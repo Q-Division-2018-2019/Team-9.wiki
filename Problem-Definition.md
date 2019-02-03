@@ -19,10 +19,26 @@
 
 ***
 
-# From the basic survey and interaction with customer
+## From the basic survey and interaction with customer
 
 |Observation and from Lit.Survey|Requirements|
 |-------------------------|------------|
 
-## 
+### 1.2 Prioritize the identified design objectives
+Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC)
 
+|Objectives||||Ranking|
+
+Rank the objectives in order of decreasing value of importance and the list is
+
+Based on the information gathered through interaction with client, initial survey and completing phase phase 1.1 the problem definition is formulated as follows
+
+Problem definition version 1.1
+
+### 1.3 Identify constraints
+
+Problem definition version 1.2
+
+### 1.4 Establish functions
+
+Problem definition version 1.3
