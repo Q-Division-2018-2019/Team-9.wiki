@@ -13,8 +13,11 @@ In order to sort cargos on the basis of color, color sorting machines are used o
 * Labour-Automated machines reduce labour cost and management issues. Also it shortens the accepted error margin to a large margin which mainly comprises human errors. 
 
 ### Sources for information are:
-1. https://youtu.be/H7HTQai7Wwg :This color sorting machines sorts different Skittles and M&Ms pieces and puts them into indiviual containers. It is mae of an AVR microcontroller(Arduino Uno),color sensor,distance sensor, servo actuators,plastic frame tubes and a few custom 3D printed parts. It is based around pseudo-realtime programming which helps keep the system running smoothly.
-2. 
+1. https://youtu.be/H7HTQai7Wwg :This color sorting machines sorts different Skittles and M&Ms pieces and puts them into indiviual containers. It is made of an AVR microcontroller(Arduino Uno),color sensor, distance sensor, servo actuators, plastic frame tubes and a few custom 3D printed parts. It is based around pseudo-realtime programming which helps keep the system running smoothly.
+2. https://youtu.be/KEzd0vXOQpc :This color sorting machine uses a specific micro controller called a Picaxe and the color sensing is done by a TCS34725 RGBC sensor from Adafruit. The hopper servo is used to grab a candy and transport to the chute which sits above the sensor. The IR setup is used as a switch to detect the candy. The LED lights and the sensor senses the color and puts in the correct container.
+3. https://youtu.be/Ulfllln6yOI :This color sorting machine requires ARDUINO TCS34725 and a servo motor. It also has a pick and place mechanism using robotic arm to pick a particular ball from a tray of colourful balls whose is then sensed using Arduino sensor and is then placed in its suitable container.
+4. https://youtu.be/3jbuM10JQtA :This color sorting machine uses image processing for object sorting.This model contains a robotic arm to place the object in the conveyer belt. The color of the object is captured by a wireless camera and  MATLAB image processing technique is used to indicate and detect the color. Further a gate is there which drops the object from the conveyer to the suitable place.
+5. https://youtu.be/2Ax0bqZjkeU :It is a Pneumatic color based Product Sorting System  which allows fast and efficient sorting of products not only on the basis of color but also on the basis of shape, size, weight, etc using Programmable Logic Controller(PLC). The PLC coordinates with sensors and piston valves in order to achieve the deired functionality and demonstrate the fully automated Color Based Product Sorting System.  
 
 
 
