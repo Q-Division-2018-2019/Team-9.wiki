@@ -73,9 +73,10 @@ Problem definition version 1.1
 Problem definition version 1.2
 
 ### 1.4 Establish functions
-    1.  Alert signal at the end of process
-1.      Time interval between two items sorting
-1.      Pick and place the cargo for sensing
-1.      Sort as fast as possible
+
+ 1.  Alert signal at the end of process
+1.  Time interval between two items sorting
+1.   Pick and place the cargo for sensing
+1.   Sort as fast as possible
 
 Problem definition version 1.3
