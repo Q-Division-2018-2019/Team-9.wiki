@@ -44,11 +44,11 @@ Priority among various objectives is set through a technique called Pair-wise Co
 
 |Objectives|Efficiency|Speed|Multicolour|Portable|Eco-friendly|Ranking|
 |----------|----------|-----|-----------|--------|------------|-------|
-|Efficiency|***|1|0|1|0||
-|Speed|0|***|0|1|0||
-|Multicolour|1|1|***|1|0||
-|Portable|0|0|0|***|0||
-|Eco-friendly|1|1|1|1|***||
+|Efficiency|***|1|0|1|0|2|
+|Speed|0|***|0|1|0|1|
+|Multicolour|1|1|***|1|0|3|
+|Portable|0|0|0|***|0|0|
+|Eco-friendly|1|1|1|1|***|4|
 
 Rank the objectives in order of decreasing value of importance and the list is
  
