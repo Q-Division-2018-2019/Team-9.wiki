@@ -23,7 +23,7 @@
 
 |Observation and from Lit.Survey|Requirements|
 |-------------------------------|------------|
-|Based on the cost of other sorting machines|Cost of the machine is around RS.2500-Rs.3000|
+|Based on the cost of other sorting machines|Cost of the machine is around Rs.2500-Rs.3000|
 |
 
 ### 1.2 Prioritize the identified design objectives
