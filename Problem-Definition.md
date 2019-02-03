@@ -63,6 +63,8 @@ Problem definition version 1.1
 
 ### 1.3 Identify constraints
 
+  1.Machine should at least 5 colors
+  2.
 Problem definition version 1.2
 
 ### 1.4 Establish functions
