@@ -64,10 +64,10 @@ Problem definition version 1.1
 
 ### 1.3 Identify constraints
 
-  Machine should at least 5 colors
-  It should sort around 5-6 items per minute
-  Weight of the machine is around 500gms
-  Dimensions should be around 40*30*25 c.cms
+ 1.  Machine should at least 5 colors
+1.   It should sort around 5-6 items per minute
+1.   Weight of the machine is around 500gms
+1.   Dimensions should be around 40*30*25 c.cms
   
   
 Problem definition version 1.2
