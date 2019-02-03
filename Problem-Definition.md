@@ -46,9 +46,9 @@ Priority among various objectives is set through a technique called Pair-wise Co
 |----------|----------|-----|-----------|--------|------------|-------|
 |Efficiency|***|1|0|1|0||
 |Speed|0|***|0|1|0||
-|Multicolour|||||||
-|Portable|||||||
-|Eco-friendly|||||||
+|Multicolour|1|1|***|1|0||
+|Portable|0|0|0|***|0||
+|Eco-friendly|1|1|1|1|***||
 
 Rank the objectives in order of decreasing value of importance and the list is
  
