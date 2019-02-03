@@ -31,11 +31,11 @@
 
 ## List of design objectives 
 
-  a.Machine must be highly efficient 
-  b.Machine should sort the color as fast as possible
-  c.Machine must sort at least 5 colors [multicolor]
-  d.Machine must be portable
-  e.Machine should be eco friendly
+  Machine must be highly efficient 
+  Machine should sort the color as fast as possible
+  Machine must sort at least 5 colors [multicolor]
+  Machine must be portable
+  Machine should be eco friendly
 
 ### 1.2 Prioritize the identified design objectives
 Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC)
@@ -51,6 +51,11 @@ Priority among various objectives is set through a technique called Pair-wise Co
 |Eco-friendly|1|1|1|1|***|4|
 
 Rank the objectives in order of decreasing value of importance and the list is
+1. Eco-friendly
+1. Multicolour
+1. Efficiency
+1. Speed
+1. Portable
  
 Based on the information gathered through interaction with client, initial survey and completing phase phase 1.1 the problem definition is formulated as follows
 
