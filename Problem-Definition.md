@@ -16,7 +16,7 @@
 |What is the budget of your machine?||
 |Do you want an alert signal to tell the end of the sorting?|Establish functions|
 |Do you want the cargo to be sorted continuously or after the previous item been sorted?||
-|Do you the machine to work continuously?||
+|Do you want the machine to work continuously?||
 
 ***
 
@@ -73,5 +73,9 @@ Problem definition version 1.1
 Problem definition version 1.2
 
 ### 1.4 Establish functions
+    1.  Alert signal at the end of process
+1.      Time interval between two items sorting
+1.      Pick and place the cargo for sensing
+1.      Sort as fast as possible
 
 Problem definition version 1.3
