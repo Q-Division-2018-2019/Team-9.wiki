@@ -24,7 +24,16 @@
 |Observation and from Lit.Survey|Requirements|
 |-------------------------------|------------|
 |Based on the cost of other sorting machines|Cost of the machine is around Rs.2500-Rs.3000|
-|
+|Based on the weight of other sorting machines|Weight of the machine is around 500gms|
+|Comparing dimensions of other sorting machine|Dimensions of the machine is 40*25*30cms [LBH]|
+
+***
+
+## List of design objectives 
+
+  a.Machine must be highly efficient 
+  b.Machine should sort the color as fast as possible
+  c.Machine must sort at least 5 colors [multicolor]
 
 ### 1.2 Prioritize the identified design objectives
 Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC)
