@@ -40,3 +40,18 @@ The Power Requirement for this model is 10 KWA and the body Material used is Sta
 ### Components required
  TCS230 TCS3200 Color Sensor,
 Arduino Nano, Breadboard and Jump Wires , Servo Motor, Switch and Power Jack.
+* **Arduino Nano**-The Arduino Nano is a small, complete, and breadboard-friendly board based on the ATmega328P (Arduino Nano 3.x). It has more or less the same functionality of the Arduino Duemilanove, but in a different package. It lacks only a DC power jack, and works with a Mini-B USB cable instead of a standard one. 
+* **Breadboard**-A breadboard is a solderless device for temporary prototype with electronics and test circuit designs. Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate.
+* **Jump wire**-A jump wire (also known as jumper wire, or jumper) is an electrical wire, or group of them in a cable, with a connector or pin at each end (or sometimes without them – simply "tinned"), which is normally used to interconnect the components of a breadboard or other prototype or test circuit, internally or with other components.
+* **Servo motor**-A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration. It consists of a suitable motor coupled to a sensor for position feedback.
+
+|SI.No|Components Required|Working principle|
+|-----|-------------------|-----------------|
+|1.   |Arduino Nano       |Arduino Nano comes with a crystal oscillator of frequency 16 MHz. It is used to produce a clock of precise frequency using constant voltage. Functions like pinMode() and digitalWrite()  are used to control the operations of digital pins while analogRead() is used to control analog pins.|
+|2.   |Breadboard         |It is a solderless device for temporary prototype with electronics and test circuit designs and is used for interconnecting different electronic components by inserting their leads or terminals into the holes.|
+|3.   |  Jump wire        |It is used to interconnect the components of a breadboard or other prototype or test circuit, internally or with other components.|
+|4.   | Servo motor       |A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration.|
+
+
+
+
