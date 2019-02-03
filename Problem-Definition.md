@@ -22,7 +22,9 @@
 ## From the basic survey and interaction with customer
 
 |Observation and from Lit.Survey|Requirements|
-|-------------------------|------------|
+|-------------------------------|------------|
+|Based on the cost of other sorting machines|Cost of the machine is around RS.2500-Rs.3000|
+|
 
 ### 1.2 Prioritize the identified design objectives
 Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC)
