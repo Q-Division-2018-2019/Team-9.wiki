@@ -1,4 +1,4 @@
-1. Designers : Sakshi, Sampathkumar, Shrinidhi, Sunil.
+* * 1. Designers : Sakshi, Sampathkumar, Shrinidhi, Sunil.
 1. Clients : Guides.
 
 
@@ -34,14 +34,18 @@
   a.Machine must be highly efficient 
   b.Machine should sort the color as fast as possible
   c.Machine must sort at least 5 colors [multicolor]
+  d.Machine must be portable
+  e.Machine should be eco friendly
 
 ### 1.2 Prioritize the identified design objectives
 Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC)
 
+
+
 |Objectives||||Ranking|
 
 Rank the objectives in order of decreasing value of importance and the list is
-
+ 
 Based on the information gathered through interaction with client, initial survey and completing phase phase 1.1 the problem definition is formulated as follows
 
 Problem definition version 1.1
