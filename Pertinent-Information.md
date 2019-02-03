@@ -36,11 +36,7 @@ MILLTEC HDHC Series Color Sorting machine is a Hetero Chromatic Sorter for suita
 
 Mark Color Sorter has been established in Coimbatore as a Color Sorter manufacturing company in South India. This business model is based on the accomplishment of Color Sorter Machine markets in all over India and abroad.
 The Power Requirement for this model is 10 KWA and the body Material used is Stainless Steel. The Cabin Dimension is 14 x 10 x 8(inches).No of Camera used is 14.
-
-
-
-
-
-
-
-
+## Working Principle
+### Components required
+ TCS230 TCS3200 Color Sensor,
+Arduino Nano, Breadboard and Jump Wires , Servo Motor, Switch and Power Jack.
