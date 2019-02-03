@@ -11,11 +11,12 @@
 |What should be the moving ability of the machine?||
 |What should be the mode of power supply?||
 |How many colors should it sort?|Identify constraints|
-|How much time should it work?||
+|How much time should the machine work for better efficiency?||
 |What should be the weight of the machine?||
 |What is the budget of your machine?||
 |Do you want an alert signal to tell the end of the sorting?|Establish functions|
 |Do you want the cargo to be sorted continuously or after the previous item been sorted?||
+|Do you the machine to work continuously?||
 
 ***
 
@@ -63,8 +64,12 @@ Problem definition version 1.1
 
 ### 1.3 Identify constraints
 
-  1.Machine should at least 5 colors
-  2.
+  Machine should at least 5 colors
+  It should sort around 5-6 items per minute
+  Weight of the machine is around 500gms
+  Dimensions should be around 40*30*25 c.cms
+  
+  
 Problem definition version 1.2
 
 ### 1.4 Establish functions
