@@ -4,17 +4,17 @@
 
 |Questions such as|This question helps the designer to|
 |-----------------|-----------------------------------|
-|What kind of sorting is expected from the machine?||
-|What should be the design of the machine?||
+|What kind of sorting is expected from the machine?|Establish client's objectives|
+|What should be the design of the machine?||          
 |How many items do you want to be sorted in a given time?||
 |What features other than this do you expect?||
 |What should be the moving ability of the machine?||
 |What should be the mode of power supply?||
-|How many colors should it sort?||
+|How many colors should it sort?|Identify constraints|
 |How much time should it work?||
 |What should be the weight of the machine?||
 |What is the budget of your machine?||
-|Do you want an alert signal to tell the end of the sorting?||
+|Do you want an alert signal to tell the end of the sorting?|Establish functions|
 |Do you want the cargo to be sorted continuously or after the previous item been sorted?||
 
 ***
