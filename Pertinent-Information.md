@@ -13,7 +13,8 @@ In order to sort cargos on the basis of color, color sorting machines are used o
 * Labour-Automated machines reduce labour cost and management issues. Also it shortens the accepted error margin to a large margin which mainly comprises human errors. 
 
 ### Sources for information are:
-
+1. https://youtu.be/H7HTQai7Wwg :This color sorting machines sorts different Skittles and M&Ms pieces and puts them into indiviual containers. It is mae of an AVR microcontroller(Arduino Uno),color sensor,distance sensor, servo actuators,plastic frame tubes and a few custom 3D printed parts. It is based around pseudo-realtime programming which helps keep the system running smoothly.
+2. 
 
 
 
