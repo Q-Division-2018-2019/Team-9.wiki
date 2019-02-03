@@ -1,4 +1,4 @@
-* * 1. Designers : Sakshi, Sampathkumar, Shrinidhi, Sunil.
+1. Designers : Sakshi, Sampathkumar, Shrinidhi, Sunil.
 1. Clients : Guides.
 
 
@@ -31,11 +31,11 @@
 
 ## List of design objectives 
 
-  Machine must be highly efficient 
-  Machine should sort the color as fast as possible
-  Machine must sort at least 5 colors [multicolor]
-  Machine must be portable
-  Machine should be eco friendly
+ 1.  Machine must be highly efficient 
+1.   Machine should sort the color as fast as possible
+1.   Machine must sort at least 5 colors [multicolor]
+1.   Machine must be portable
+1.   Machine should be eco friendly
 
 ### 1.2 Prioritize the identified design objectives
 Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC)
