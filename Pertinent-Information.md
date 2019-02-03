@@ -32,7 +32,7 @@ MILLTEC HDHC Series Color Sorting machine is a Hetero Chromatic Sorter for suita
 
 3. ### Trichromatic Color Sorter
 
-![](https://www.bing.com/images/search?view=detailV2&ccid=ZVfEkkaY&id=041812D710E8F5C7CB0768DAA823B4801FDEB0AD&thid=OIP.ZVfEkkaYQzYLG7X2nAINKAHaHa&mediaurl=https%3a%2f%2fpimg.tradeindia.com%2f02717225%2fb%2f16%2fTrichromatic-Color-Sorter.jpg&exph=500&expw=500&q=Trichromatic+Color+Sorter&simid=608022545734304830&selectedIndex=1)
+![](https://www.google.co.in/imgres?imgurl=https%3A%2F%2Fcpimg.tistatic.com%2F02717225%2Fb%2F21%2FTrichromatic-Color-Sorter.jpg&imgrefurl=http%3A%2F%2Fwww.marksorter.com%2Ftrichromatic-color-sorter-2717225.html&docid=p00IyySgNo68qM&tbnid=5McdN-S1Kqs27M%3A&vet=10ahUKEwi4x--dm6DgAhWIdn0KHbs1A-cQMwhAKAAwAA..i&w=500&h=500&bih=657&biw=1366&q=Trichromatic%20Color%20Sorter&ved=0ahUKEwi4x--dm6DgAhWIdn0KHbs1A-cQMwhAKAAwAA&iact=mrc&uact=8)
 
 Mark Color Sorter has been established in Coimbatore as a Color Sorter manufacturing company in South India. This business model is based on the accomplishment of Color Sorter Machine markets in all over India and abroad.
 The Power Requirement for this model is 10 KWA and the body Material used is Stainless Steel. The Cabin Dimension is 14 x 10 x 8(inches).No of Camera used is 14.
