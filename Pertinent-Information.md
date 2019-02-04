@@ -56,3 +56,8 @@ Arduino Nano, Breadboard and Jump Wires , Servo Motor, Switch and Power Jack.
 ### Links
 
 https://howtomechatronics.com/projects/arduino-color-sorter-project/
+https://instructables.com/
+https://engineersgarage.com/
+https://forum.arduino.cc/
+https://forum.adafruit.com/
+http://academicscience.co.in/admin/resources/project/paper/f201710161508140921.pdf
