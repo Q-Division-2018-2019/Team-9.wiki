@@ -53,5 +53,6 @@ Arduino Nano, Breadboard and Jump Wires , Servo Motor, Switch and Power Jack.
 |4.   | Servo motor       |A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration.|
 
 
+### Links
 
-
+https://howtomechatronics.com/projects/arduino-color-sorter-project/
