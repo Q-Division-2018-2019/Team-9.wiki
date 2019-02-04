@@ -42,9 +42,9 @@ Priority among various objectives is set through a technique called Pair-wise Co
 
 |Objectives|Speed|Multicolour|Portable|Score|
 |----------|-----|-----------|--------|-----|
-|Speed|***|0|1||
-|Multicolour|1|***|1||
-|Portable|0|0|***||
+|Speed|***|0|1|1|
+|Multicolour|1|***|1|2|
+|Portable|0|0|***|0|
 
 Rank the objectives in order of decreasing value of importance and the list is
 
@@ -56,27 +56,30 @@ Based on the information gathered through interaction with client, initial surve
 
 Problem definition version 1.1
 
-Devise a sorting machine which is eco-friendly, so that it can sort multicolour cargo with great efficiency and speed with a portable system.
+Devise a sorting machine which sorts **multicolour** marbles **as soon as possible** with a **portable** system.
 
 ### 1.3 Identify constraints
 
  1.  Machine should sort at least 5 colors.
-1.   It should sort around 5-6 items per minute.
+1.   It should sort around 5-6 marbles per minute.
 1.   Weight of the machine is around 1kg.
 1.   Dimensions should be around `40*30*25` c.cms.
+1. Marble diameter should be less than 4cm.
+1. Marble weight should not be more than 5gms.
   
   
 Problem definition version 1.2
 
-Design a sorting machine which is eco-friendly, so that it can sort multicolour cargo with great efficiency and speed with a portable system. The machine should sort around 5-6 items per minute of at least 5 colours. The weight of the machine is around 1kg with dimensions of around `40*30*25` c.cms.
+Devise a sorting machine which sorts **multicolour** marbles **as soon as possible** with a **portable** system.
+ The machine should sort around **5-6 marbles per minute** of at least **5 colours**. The weight of the machine is around **1kg** with dimensions of around **`40*30*25` c.cms**. The marble to be sorted should not exceed **diameter of 4cm **and **weight of around 5gms**.
 
 ### 1.4 Establish functions
 
  1.  Alert signal at the end of process
-1.  Time interval between two items sorting
-1.   Pick and place the cargo for sensing
-1.   Sort as fast as possible
+1.  Manually the marble should be placed for sorting
+1. Colour sensed marble should get collected in the assigned container
 
 Problem definition version 1.3
 
-Devise a sorting machine which is eco-friendly, so that it can sort multicolour cargo with great efficiency and speed with a portable system. The machine should sort around 5-6 items per minute of at least 5 colours. The weight of the machine is around 1kg with dimensions of around `40*30*25` c.cms. The item should be picked and placed for sensing from unsorted group by pick and place mechanism at a particular time interval to sort items as fast as possible. It should give an alert after the completion of the process.
+Devise a sorting machine which sorts **multicolour** marbles **as soon as possible** with a **portable** system.
+ The machine should sort around **5-6 items per minute** of at least **5 colours**. The weight of the machine is around **1kg** with dimensions of around **`40*30*25` c.cms**.The marble to be sorted should not exceed **diameter of 4cm **and **weight of around 5gms**. The unsorted marbles are placed manually which after being sensed gets collected in assigned container and provides an alert signal at the end of the process.
