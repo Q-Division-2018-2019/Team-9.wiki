@@ -17,6 +17,7 @@
 |Do you want an alert signal to tell the end of the sorting?|Establish functions|
 |Do you want the cargo to be sorted continuously or after the previous item been sorted?||
 |Do you want the machine to work continuously?||
+|Do you want the machine to sort as fast as possible?|| 
 
 ***
 
