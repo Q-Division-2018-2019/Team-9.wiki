@@ -32,11 +32,11 @@
 
 ## List of design objectives 
 
- 1.  Machine must be highly efficient 
-1.   Machine should sort the color as fast as possible
-1.   Machine must sort multicolour
-1.   Machine must be portable
-1.   Machine should be eco-friendly
+ 1.  Machine must be highly efficient.
+1.   Machine should sort the color as fast as possible.
+1.   Machine must sort multicolour.
+1.   Machine must be portable.
+1.   Machine should be eco-friendly.
 
 ### 1.2 Prioritize the identified design objectives
 Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC)
@@ -66,15 +66,15 @@ Devise a sorting machine which is eco-friendly, so that it can sort multicolour 
 
 ### 1.3 Identify constraints
 
- 1.  Machine should sort at least 5 colors
-1.   It should sort around 5-6 items per minute
-1.   Weight of the machine is around 1kg
-1.   Dimensions should be around `40*30*25` c.cms
+ 1.  Machine should sort at least 5 colors.
+1.   It should sort around 5-6 items per minute.
+1.   Weight of the machine is around 1kg.
+1.   Dimensions should be around `40*30*25` c.cms.
   
   
 Problem definition version 1.2
 
-Devise a sorting machine which is eco-friendly, so that it can sort multicolour cargo with great efficiency and speed with a portable system. The machine should sort around 5-6 items per minute of at least 5 colours. The weight of the machine is around 1kg with dimensions of around `40*30*25` c.cms.
+Design a sorting machine which is eco-friendly, so that it can sort multicolour cargo with great efficiency and speed with a portable system. The machine should sort around 5-6 items per minute of at least 5 colours. The weight of the machine is around 1kg with dimensions of around `40*30*25` c.cms.
 
 ### 1.4 Establish functions
 
