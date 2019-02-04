@@ -26,7 +26,7 @@
 |-------------------------------|------------|
 |Based on the cost of other sorting machines|Cost of the machine is around Rs.2500-Rs.3000|
 |Based on the weight of other sorting machines|Weight of the machine is around 1kg|
-|Comparing dimensions of other sorting machine|Dimensions of the machine is 40*30*25 c.cm [LBH]|
+|Comparing dimensions of other sorting machine|Dimensions of the machine is `40*30*25` c.cm [LBH]|
 
 ***
 
