@@ -69,12 +69,12 @@ Devise a sorting machine which is eco-friendly, so that it can sort multicolour 
  1.  Machine should sort at least 5 colors
 1.   It should sort around 5-6 items per minute
 1.   Weight of the machine is around 1kg
-1.   Dimensions should be around 40*30*25 c.cms
+1.   Dimensions should be around `40*30*25` c.cms
   
   
 Problem definition version 1.2
 
-Devise a sorting machine which is eco-friendly, so that it can sort multicolour cargo with great efficiency and speed with a portable system. The machine should sort around 5-6 items per minute of at least 5 colours. The weight of the machine is around 1kg with dimensions of around 40*30*25 c.cms.
+Devise a sorting machine which is eco-friendly, so that it can sort multicolour cargo with great efficiency and speed with a portable system. The machine should sort around 5-6 items per minute of at least 5 colours. The weight of the machine is around 1kg with dimensions of around `40*30*25` c.cms.
 
 ### 1.4 Establish functions
 
@@ -85,4 +85,4 @@ Devise a sorting machine which is eco-friendly, so that it can sort multicolour 
 
 Problem definition version 1.3
 
-Devise a sorting machine which is eco-friendly, so that it can sort multicolour cargo with great efficiency and speed with a portable system. The machine should sort around 5-6 items per minute of at least 5 colours. The weight of the machine is around 1kg with dimensions of around 40*30*25 c.cms. The item should be picked and placed for sensing from unsorted group by pick and place mechanism at a particular time interval to sort items as fast as possible. It should give an alert after the completion of the process.
+Devise a sorting machine which is eco-friendly, so that it can sort multicolour cargo with great efficiency and speed with a portable system. The machine should sort around 5-6 items per minute of at least 5 colours. The weight of the machine is around 1kg with dimensions of around `40*30*25` c.cms. The item should be picked and placed for sensing from unsorted group by pick and place mechanism at a particular time interval to sort items as fast as possible. It should give an alert after the completion of the process.
