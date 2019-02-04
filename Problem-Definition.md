@@ -12,6 +12,7 @@
 |What should be the mode of power supply?||
 |How many colors should it sort?|Identify constraints|
 |How much time should the machine work for better efficiency?||
+|Do you want the machine to be portable?||
 |What should be the weight of the machine?||
 |What is the budget of your machine?||
 |Do you want an alert signal to tell the end of the sorting?|Establish functions|
