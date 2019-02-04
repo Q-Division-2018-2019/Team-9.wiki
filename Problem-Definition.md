@@ -2,17 +2,15 @@
 1. Clients : Guides.
 
 
-|Questions such as|This question helps the designer to|
-|-----------------|-----------------------------------|
-|What kind of sorting is expected from the machine?|Establish client's objectives|
-|What should be the design of the machine?||          
-|How many items do you want to be sorted in a given time?||
+|Questions such as|Answers for the questions asked|This question helps the designer to|
+|-----------------|-------------------------------|-----------------------------------|
+|What kind of sorting is expected from the machine?|Sorting of marbles based on colour|objective|          
+|How many items do you want to be sorted in a given time?|It should sort 5-6 marbles per minute|objective|
 |What features other than this do you expect?||
-|What should be the moving ability of the machine?||
-|What should be the mode of power supply?||
-|How many colors should it sort?|Identify constraints|
+|Should the machine be portable or fixed at a particular point?|It should be portable|objective|
+|How many colors should it sort?|It should sort at least 5 colours|constraint|
+|What must be the weight of the marble to be sorted?|It should not be more than 5 gms|contraint|
 |How much time should the machine work for better efficiency?||
-|Do you want the machine to be portable?||
 |What should be the weight of the machine?||
 |What is the budget of your machine?||
 |Do you want an alert signal at the end of the sorting?|Establish functions|
