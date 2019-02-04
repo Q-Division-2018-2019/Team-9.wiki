@@ -82,4 +82,4 @@ Devise a sorting machine which sorts **multicolour** marbles **as soon as possib
 Problem definition version 1.3
 
 Devise a sorting machine which sorts **multicolour** marbles **as soon as possible** with a **portable** system.
- The machine should sort around **5-6 items per minute** of at least **5 colours**. The weight of the machine is around **1kg** with dimensions of around **`40*30*25` c.cms**.The marble to be sorted should not exceed **diameter of 4cm **and **weight of around 5gms**. The unsorted marbles are placed manually which after being sensed gets collected in assigned container and provides an alert signal at the end of the process.
+ The machine should sort around **5-6 items per minute** of at least **5 colours**. The weight of the machine is around **1kg** with dimensions of around **`40*30*25` c.cms**.The marble to be sorted should not exceed **diameter of 4cm **and **weight of around 5gms**. The unsorted marbles are placed** manually** which after being sensed gets collected in **assigned container** and provides an **alert signal** at the end of the process.
