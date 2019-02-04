@@ -4,20 +4,18 @@
 
 |Questions such as|Answers for the questions asked|This question helps the designer to|
 |-----------------|-------------------------------|-----------------------------------|
-|What kind of sorting is expected from the machine?|Sorting of marbles based on colour|objective|          
-|How many items do you want to be sorted in a given time?|It should sort 5-6 marbles per minute|objective|
-|What features other than this do you expect?||
-|Should the machine be portable or fixed at a particular point?|It should be portable|objective|
-|How many colors should it sort?|It should sort at least 5 colours|constraint|
-|What must be the weight of the marble to be sorted?|It should not be more than 5 gms|contraint|
+|What kind of sorting is expected from the machine?|Sorting of marbles based on colour|Objective|          
+|How many items do you want to be sorted in a given time?|It should sort 5-6 marbles per minute|Objective|
+|Should the machine be portable or fixed at a particular point?|It should be portable|Objective|
+|How many colors should it sort?|It should sort at least 5 colours|Constraint|
+|What must be the weight of the marble to be sorted?|It should not be more than 5 gms|Constraint|
+|What must the size of the marble the machine should sort?|Diameter should not be more than 4cm|Constraint|
 |How much time should the machine work for better efficiency?||
-|What should be the weight of the machine?||
-|What is the budget of your machine?||
-|Do you want an alert signal at the end of the sorting?|Establish functions|
-|Do you want the cargo to be sorted continuously or after the previous item been sorted?||
-|Do you want the machine to work continuously?||
-|Do you want the machine to sort as fast as possible?|| 
-|Do you want the machine to pick and place the cargo by itself?|| 
+|What should be the weight of the machine?|1kg|Constraint|
+|What is the budget of your machine?|Around Rs.2500-Rs.3000|Constraint|
+|Do you want an alert signal at the end of the sorting?|Yes|Function|
+|What should be the time lap between sorting of 2 consecutive marbles?|Around 5s|Function|
+|Do you want the machine to pick and place the marble by itself or you want it to be done manually?|Manually it should be done|Function| 
 
 ***
 
