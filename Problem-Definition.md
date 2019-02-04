@@ -18,6 +18,7 @@
 |Do you want the cargo to be sorted continuously or after the previous item been sorted?||
 |Do you want the machine to work continuously?||
 |Do you want the machine to sort as fast as possible?|| 
+|Do you want the machine to pick n place the cargo by itself?|| 
 
 ***
 
