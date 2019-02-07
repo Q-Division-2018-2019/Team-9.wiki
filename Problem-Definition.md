@@ -1,3 +1,5 @@
+
+***
 1. Designers : Sakshi, Sampathkumar, Shrinidhi, Sunil.
 1. Clients : Guides.
 
@@ -11,12 +13,13 @@
 |What must be the weight of the marble to be sorted?|It should not be more than 5 gms|Constraint|
 |What must the size of the marble the machine should sort?|Diameter should not be more than 4cm|Constraint|
 |What should be the weight of the machine?|Around 2-3kg|Constraint|
+|What should be the dimensions of the machine?|Around 40*25*40 cms [LBH]|constraint|
 |What should be the time lap between sorting of 2 consecutive marbles?|Around 5s|Constraint|
 |What is the budget of your machine?|Around Rs.2500-Rs.3000|Constraint|
 |What is the age group of people do u want the machine to be used|Above 10 years of age|constraint|
 |Do you want an alert signal at the end of the sorting?|Yes|Function|
 |Do you want the machine to pick and place the marble by itself or you want it to be done manually?|It should pick marbles by itself|Function| 
-|Do you want the machine to count the marbles?|No|Function|
+|Do you want the machine to count the marbles?|yes|Function|
 |Where should the colour sensed marbles be collected?|After sensing, the marble must get collected in particular storage containers assigned|Function|
 
 ***
@@ -26,8 +29,8 @@
 |Observation and from Lit.Survey|Requirements|
 |-------------------------------|------------|
 |Based on the cost of other sorting machines|Cost of the machine is around Rs.2500-Rs.3000|
-|Based on the weight of other sorting machines|Weight of the machine is around 1kg|
-|Comparing dimensions of other sorting machine|Dimensions of the machine is `40*30*25` c.cm [LBH]|
+|Based on the weight of other sorting machines|Weight of the machine is around 2-3kg|
+|Comparing dimensions of other sorting machine|Dimensions of the machine is `40*25*40` c.cm [LBH]|
 
 ***
 
@@ -64,8 +67,8 @@ Devise a sorting machine which sorts **multicolour** marbles **as soon as possib
 
  1.  Machine should sort at least 5 colors.
 1.   It should sort around 5-6 marbles per minute.
-1.   Weight of the machine is around 1kg.
-1.   Dimensions should be around `40*30*25` c.cms.
+1.   Weight of the machine is around 2-3kg.
+1.   Dimensions should be around `40*25*40` c.cms.
 1. Marble diameter should be less than 4cm.
 1. Marble weight should not be more than 5gms.
   
@@ -73,15 +76,16 @@ Devise a sorting machine which sorts **multicolour** marbles **as soon as possib
 Problem definition version 1.2
 
 Devise a sorting machine which sorts **multicolour** marbles **as soon as possible** with a **portable** system.
- The machine should sort around **5-6 marbles per minute** of at least **5 colours**. The weight of the machine is around **1kg** with dimensions of around **`40*30*25` c.cms**. The marble to be sorted should not exceed **diameter of 4cm** and **weight of around 5gms**.
+ The machine should sort around **5-6 marbles per minute** of at least **5 colours**. The weight of the machine is around **2-3kg** with dimensions of around **`40*25*40` c.cms**. The marble to be sorted should not exceed **diameter of 4cm** and **weight of around 5gms**.
 
 ### 1.4 Establish functions
 
  1.  Alert signal at the end of process
-1.  Manually the marble should be placed for sorting
+1.  Marbles should be picked by machine itself
 1. Colour sensed marble should get collected in the assigned container
+   Machine must count the number of marbles. 
 
 Problem definition version 1.3
 
 Devise a sorting machine which sorts **multicolour** marbles **as soon as possible** with a **portable** system.
- The machine should sort around **5-6 items per minute** of at least **5 colours**. The weight of the machine is around **1kg** with dimensions of around **`40*30*25` c.cms**.The marble to be sorted should not exceed **diameter of 4cm** and **weight of around 5gms**. The unsorted marbles are placed **manually** which after being sensed gets collected in **assigned container** and provides an **alert signal** at the end of the process.
+ The machine should sort around **5-6 items per minute** of at least **5 colours**. The weight of the machine is around **2-3kg** with dimensions of around **`40*25*40` c.cms**.The marble to be sorted should not exceed **diameter of 4cm** and **weight of around 5gms**. The unsorted marbles are picked and placed **by robotic arm** which after being sensed gets collected in **assigned container** and provides an **alert signal** at the end of the process.Also counts the number of marbles that are sorted.
