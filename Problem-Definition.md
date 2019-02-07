@@ -10,11 +10,13 @@
 |How many colors should it sort?|It should sort at least 5 colours|Constraint|
 |What must be the weight of the marble to be sorted?|It should not be more than 5 gms|Constraint|
 |What must the size of the marble the machine should sort?|Diameter should not be more than 4cm|Constraint|
-|What should be the weight of the machine?|1kg|Constraint|
+|What should be the weight of the machine?|Around 2-3kg|Constraint|
 |What should be the time lap between sorting of 2 consecutive marbles?|Around 5s|Constraint|
 |What is the budget of your machine?|Around Rs.2500-Rs.3000|Constraint|
+|What is the age group of people do u want the machine to be used|Above 10 years of age|constraint|
 |Do you want an alert signal at the end of the sorting?|Yes|Function|
-|Do you want the machine to pick and place the marble by itself or you want it to be done manually?|Manually it should be done|Function| 
+|Do you want the machine to pick and place the marble by itself or you want it to be done manually?|It should pick marbles by itself|Function| 
+|Do you want the machine to count the marbles?|No|Function|
 |Where should the colour sensed marbles be collected?|After sensing, the marble must get collected in particular storage containers assigned|Function|
 
 ***
