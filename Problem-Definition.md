@@ -83,7 +83,7 @@ Devise a sorting machine which sorts **multicolour** marbles **as soon as possib
  1.  Alert signal at the end of process
 1.  Marbles should be picked and placed by machine itself for colour sensing
 1. Colour sensed marble should get collected in the assigned container
- 1. Machine must count the number of marbles each colour. 
+ 1. Machine must count the number of marbles of each colour. 
 
 Problem definition version 1.3
 
