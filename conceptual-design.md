@@ -7,7 +7,9 @@ Devise a sorting machine which sorts **multi-color** marbles **as soon as possib
 
 |inputs|outputs|
 |------|-------|
-|power supply|heat energy|
+|Power supply|Heat energy|
+|Unsorted marbles|Sorted marbles|
+|Coding|Sorting|
 
 
 
