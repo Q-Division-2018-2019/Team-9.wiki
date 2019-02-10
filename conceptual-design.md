@@ -9,8 +9,17 @@ Devise a sorting machine which sorts **multi-color** marbles **as soon as possib
 |------|-------|
 |Power supply|Heat energy|
 |Unsorted marbles|Sorted marbles|
-|Coding|Sorting|
-ndnkndk
+|Coding|Sorting
 
 ![](https://user-images.githubusercontent.com/46927928/52530514-e7aa0100-2d2c-11e9-9847-ff3b320f9075.png)
 
+### List the function of the system
+
+|Sl no|Functions|
+|-----|---------|
+|1|Place the marbles|
+|2|Sensing the color|
+|3|Sorting|
+|4|Signal after the completion|
+|5|Counting the number of marbles|
+|6|
