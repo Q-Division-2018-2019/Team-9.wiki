@@ -22,4 +22,5 @@ Devise a sorting machine which sorts **multi-color** marbles **as soon as possib
 |3|Sorting|
 |4|Signal after the completion|
 |5|Counting the number of marbles|
-|6|
+|6|Display the sorted marbles|
+|7|Storing the sorted marbles|
