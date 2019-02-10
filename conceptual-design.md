@@ -10,7 +10,7 @@ Devise a sorting machine which sorts **multi-color** marbles **as soon as possib
 |Power supply|Heat energy|
 |Unsorted marbles|Sorted marbles|
 |Coding|Sorting|
-
+ndnkndk
 
 ![](https://user-images.githubusercontent.com/46927928/52530514-e7aa0100-2d2c-11e9-9847-ff3b320f9075.png)
 
