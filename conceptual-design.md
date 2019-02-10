@@ -5,11 +5,11 @@ Devise a sorting machine which sorts **multi-color** marbles **as soon as possib
 
 ### List the inputs outputs of the system and represent black box model 
 
-|inputs|outputs|
+|Inputs|Outputs|
 |------|-------|
 |Power supply|Heat energy|
 |Unsorted marbles|Sorted marbles|
-|Coding|Sorting
+|Coding|Sorting|
 
 ![](https://user-images.githubusercontent.com/46927928/52530514-e7aa0100-2d2c-11e9-9847-ff3b320f9075.png)
 
@@ -24,3 +24,20 @@ Devise a sorting machine which sorts **multi-color** marbles **as soon as possib
 |5|Counting the number of marbles|
 |6|Display the sorted marbles|
 |7|Storing the sorted marbles|
+
+### Function tree
+
+
+### The glass box representation of the system in terms of functional blocks 
+
+
+### Morphological chart by exploring the other alternative means of achieving the functions
+
+|Sl.no|Function|Mean1|Mean2|Mean3|Mean4|Mean5|
+|-----|--------|-----|-----|-----|-----|-----|
+|1|Placing|Grippers|Conveyer belt|Fork lift|Rack and pinion|Hopers|
+|2|Sensing|Sensors|Image processing||||
+|3|Separating|Stepper motor|Conveyer belt||||
+|4|Alert signal|Buzzer|Voice|LED|Message||
+|5|Display|Screen|Message|Email|Voice||
+
