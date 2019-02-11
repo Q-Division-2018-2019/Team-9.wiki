@@ -28,6 +28,8 @@ Devise a sorting machine which sorts **multi-color** marbles **as soon as possib
 ### Function tree
 
 
+![](https://user-images.githubusercontent.com/46927928/52570394-54122680-2e39-11e9-9646-899f627d2657.png)
+
 ### The glass box representation of the system in terms of functional blocks 
 
 
