@@ -1,4 +1,4 @@
-### Problem definition
+ ## Problem definition
 
 Devise a sorting machine which sorts **multi-color** marbles **as soon as possible** with a **portable** system.
  The machine should sort around **5-6 items per minute** of at least **5 colors**. The weight of the machine is around **2-3 kg** with dimensions of around **`40*25*40` cubic.cms**.The marble to be sorted should not exceed **diameter of 4 cms** and **weight of around 5 grams**. The unsorted marbles are picked and placed **by robotic arm** which after being sensed gets collected in **assigned container** and provides an **alert signal** at the end of the process.Also **count the number of marbles of each color** that are sorted.
@@ -11,10 +11,9 @@ Devise a sorting machine which sorts **multi-color** marbles **as soon as possib
 |Unsorted marbles|Sorted marbles|
 |Coding|Sorting|
 
-      ### Black Model
+###  Black Box
 
 ![](https://user-images.githubusercontent.com/46927928/52530514-e7aa0100-2d2c-11e9-9847-ff3b320f9075.png)
-
 ### List the function of the system
 
 |Sl no|Functions|
@@ -27,7 +26,7 @@ Devise a sorting machine which sorts **multi-color** marbles **as soon as possib
 |6|Display the sorted marbles|
 |7|Storing the sorted marbles|
 
-      ### Function tree
+###  Function tree
 
 
 ![](https://user-images.githubusercontent.com/46927928/52570394-54122680-2e39-11e9-9646-899f627d2657.png)
