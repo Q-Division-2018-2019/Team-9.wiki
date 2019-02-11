@@ -11,6 +11,8 @@ Devise a sorting machine which sorts **multi-color** marbles **as soon as possib
 |Unsorted marbles|Sorted marbles|
 |Coding|Sorting|
 
+      ### Black Model
+
 ![](https://user-images.githubusercontent.com/46927928/52530514-e7aa0100-2d2c-11e9-9847-ff3b320f9075.png)
 
 ### List the function of the system
@@ -25,7 +27,7 @@ Devise a sorting machine which sorts **multi-color** marbles **as soon as possib
 |6|Display the sorted marbles|
 |7|Storing the sorted marbles|
 
-### Function tree
+      ### Function tree
 
 
 ![](https://user-images.githubusercontent.com/46927928/52570394-54122680-2e39-11e9-9646-899f627d2657.png)
