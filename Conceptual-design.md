@@ -33,14 +33,13 @@ Devise a sorting machine which sorts **multi-color** marbles **as soon as possib
 
 ### The glass box representation of the system in terms of functional blocks 
 
-
+![](https://user-images.githubusercontent.com/46927928/52643629-72445900-2f03-11e9-8b26-0e2feec8aadf.jpg)
 ### Morphological chart by exploring the other alternative means of achieving the functions
 
 |Sl.no|Function|Mean1|Mean2|Mean3|Mean4|Mean5|
 |-----|--------|-----|-----|-----|-----|-----|
 |1|Placing|Grippers|Conveyer belt|Fork lift|Rack and pinion|Hopers|
 |2|Sensing|Sensors|Image processing||||
-|3|Separating|Stepper motor|Conveyer belt||||
-|4|Alert signal|Buzzer|Voice|LED|Message||
-|5|Display|Screen|Message|Email|Voice||
+|3|Alert signal|Buzzer|Voice|LED|Message||
+|4|Display|Screen|Message|Email|Voice||
 
