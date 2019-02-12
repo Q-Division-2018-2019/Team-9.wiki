@@ -13,7 +13,7 @@ Devise a sorting machine which sorts **multi-color** marbles **as soon as possib
 
 ###  Black Box
 
-![](https://user-images.githubusercontent.com/46927928/52530514-e7aa0100-2d2c-11e9-9847-ff3b320f9075.png)
+![](https://user-images.githubusercontent.com/46927928/52645378-acfbc080-2f06-11e9-988f-334b42053bdd.png)
 ### List the function of the system
 
 |Sl no|Functions|
