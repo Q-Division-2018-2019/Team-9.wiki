@@ -14,17 +14,22 @@ Devise a sorting machine which sorts **multi-color** marbles **as soon as possib
 ###  Black Box
 
 ![](https://user-images.githubusercontent.com/46927928/52645378-acfbc080-2f06-11e9-988f-334b42053bdd.png)
+### User  
+|Functions|Sub-functions|
+|---------|-------------|
+|Placing|To store the marbles and dispense each marble one by one.|
+|Sensing|To identify the color of marble.|
+|Storing|To store the marble in a given container on the basis of identified color.|
+|Display|Display an alert signal after all the marbles get sorted and the number of marbles of each color.|
 ### List the function of the system
 
 |Sl no|Functions|
 |-----|---------|
 |1|Place the marbles|
 |2|Sensing the color|
-|3|Sorting|
+|3|Storing it on the basis of identified color|
 |4|Signal after the completion|
-|5|Counting the number of marbles|
-|6|Display the sorted marbles|
-|7|Storing the sorted marbles|
+|5|Counting and displaying the number of marbles|
 
 ###  Function tree
 
