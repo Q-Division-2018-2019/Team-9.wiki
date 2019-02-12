@@ -14,7 +14,7 @@ Devise a sorting machine which sorts **multi-color** marbles **as soon as possib
 ###  Black Box
 
 ![](https://user-images.githubusercontent.com/46927928/52645378-acfbc080-2f06-11e9-988f-334b42053bdd.png)
-### User  
+### User-System Interaction Table 
 |Functions|Sub-functions|
 |---------|-------------|
 |Placing|To store the marbles and dispense each marble one by one.|
@@ -36,14 +36,18 @@ Devise a sorting machine which sorts **multi-color** marbles **as soon as possib
 
 ![](https://user-images.githubusercontent.com/46927928/52570394-54122680-2e39-11e9-9646-899f627d2657.png)
 
+
 ### The glass box representation of the system in terms of functional blocks 
 
+
 ![](https://user-images.githubusercontent.com/46927928/52643629-72445900-2f03-11e9-8b26-0e2feec8aadf.jpg)
+
+
 ### Morphological chart by exploring the other alternative means of achieving the functions
 
-|Sl.no|Function|Mean1|Mean2|Mean3|Mean4|Mean5|
-|-----|--------|-----|-----|-----|-----|-----|
-|1|Placing|Grippers|Conveyer belt|Fork lift|Rack and pinion|Hopers|
+|Sl.no|Function|Mean1|Mean2|Mean3|Mean4|
+|-----|--------|-----|-----|-----|-----|
+|1|Placing|Grippers|Conveyer belt|Fork lift|Hopers|
 |2|Sensing|Sensors|Image processing||||
 |3|Alert signal|Buzzer|Voice|LED|Message||
 |4|Display|Screen|Message|Email|Voice||
