@@ -9,18 +9,12 @@ Devise a sorting machine which sorts **multi-color** marbles **as soon as possib
 |------|-------|
 |Power supply|Heat energy|
 |Unsorted marbles|Sorted marbles|
-|Coding|Sorting|
+|ON/OFF|Sorting|
 
 ###  Black Box
 
 ![](https://user-images.githubusercontent.com/46927928/52645378-acfbc080-2f06-11e9-988f-334b42053bdd.png)
-### User-System Interaction Table 
-|Functions|Sub-functions|
-|---------|-------------|
-|Placing|To store the marbles and dispense each marble one by one.|
-|Sensing|To identify the color of marble.|
-|Storing|To store the marble in a given container on the basis of identified color.|
-|Display|Display an alert signal after all the marbles get sorted and the number of marbles of each color.|
+
 ### List the function of the system
 
 |Sl no|Functions|
@@ -31,6 +25,13 @@ Devise a sorting machine which sorts **multi-color** marbles **as soon as possib
 |4|Signal after the completion|
 |5|Counting and displaying the number of marbles|
 
+### User-System Interaction Table 
+|Functions|Sub-functions|
+|---------|-------------|
+|Placing|To store the marbles and dispense each marble one by one.|
+|Sensing|To identify the color of marble.|
+|Storing|To store the marble in a given container on the basis of identified color.|
+|Display|Display an alert signal after all the marbles get sorted and the number of marbles of each color.|
 ###  Function tree
 
 
