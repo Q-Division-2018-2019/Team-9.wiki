@@ -63,6 +63,8 @@ The hoppers keep the storage of the unsorted marbles which rolls one by one near
 
 ### Concept 2
 
+![22](https://user-images.githubusercontent.com/47177845/52682712-5e7e0e80-2f66-11e9-95d0-0843f1646046.jpg)
+
 Unsorted marbles are put for sorting manually. After the colour sensing by colour sensors, the marble is pushed out of the box and the from mover makes the marble roll over the slide which has gates opening for each colour over the slide and hence collects the marbles. It gives a voice message for the completion of the task and the count for number of marbles sorted.
 
 ### Concept 3
