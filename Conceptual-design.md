@@ -57,6 +57,8 @@ Devise a sorting machine which sorts **multi-color** marbles **as soon as possib
 
 ### Concept 1
  
+![1](https://user-images.githubusercontent.com/47177845/52682146-650b8680-2f64-11e9-9a6a-12a4a5d23840.jpg)
+
 The hoppers keep the storage of the unsorted marbles which rolls one by one near the photo-voltaic sensors for sensing. After sensing, the stepper motor rotates to an angle where the storage of the colour to be sorted is present. The marble rolls down there and gets sorted. At the end of the process LED signal shows the end of the process and the display screen counts the number of marbles sorted.
 
 ### Concept 2
