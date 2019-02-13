@@ -53,3 +53,20 @@ Devise a sorting machine which sorts **multi-color** marbles **as soon as possib
 |3|Alert signal|Buzzer|Voice|LED|Message||
 |4|Display|Screen|Message|Email|Voice||
 
+## Concept designs
+
+### Concept 1
+ 
+The hoppers keep the storage of the unsorted marbles which rolls one by one near the photo-voltaic sensors for sensing. After sensing, the stepper motor rotates to an angle where the storage of the colour to be sorted is present. The marble rolls down there and gets sorted. At the end of the process LED signal shows the end of the process and the display screen counts the number of marbles sorted.
+
+### Concept 2
+
+Unsorted marbles are put for sorting manually. After the colour sensing by colour sensors, the marble is pushed out of the box and the from mover makes the marble roll over the slide which has gates opening for each colour over the slide and hence collects the marbles. It gives a voice message for the completion of the task and the count for number of marbles sorted.
+
+### Concept 3
+
+The marbles are placed over the conveyer belt by the robotic arm for the colour sensing by infrared sensors. The gate which is coded for the particular colour closes which are over the conveyer belt and hence sorts the marbles. It gives an message on the device it is connected to about the completion of process and the marble numbers.
+
+### Concept 4
+
+The tube holds the unsorted marbles and releases one by one the marbles over the conveyer belt, which moves near the grippe. The gripper then senses the colour due to presence of colour sensors within it and stores in itself where the assigned slot for that colour is. It gives a buzzer sound for end of process.
