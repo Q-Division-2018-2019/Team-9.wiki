@@ -48,7 +48,7 @@ Devise a sorting machine which sorts **multi-color** marbles **as soon as possib
 
 |Sl.no|Function|Mean1|Mean2|Mean3|Mean4|
 |-----|--------|-----|-----|-----|-----|
-|1|Placing|Grippers|Conveyer belt|Robotic arm|Hopers|
+|1|Placing|Grippers|Manually|Robotic arm|Hoppers|
 |2|Colour Sensing|Photo-voltaic Sensors|Infrared sensors|Image processing|
 |3|Alert signal|Buzzer|Voice|LED|Message|
 |4|Display|Screen|Message|Email|Voice|
