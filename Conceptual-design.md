@@ -34,7 +34,9 @@ Devise a sorting machine which sorts **multi-color** marbles **as soon as possib
 |Display|Display an alert signal after all the marbles get sorted and the number of marbles of each color.|
 ###  Function tree
 
-![](https://user-images.githubusercontent.com/46927928/52851777-fa617300-313c-11e9-916e-bfb40949d31b.png)
+
+![](https://user-images.githubusercontent.com/46927928/52570394-54122680-2e39-11e9-9646-899f627d2657.png)
+
 
 ### The glass box representation of the system in terms of functional blocks 
 
@@ -47,15 +49,14 @@ Devise a sorting machine which sorts **multi-color** marbles **as soon as possib
 |Sl.no|Function|Mean1|Mean2|Mean3|Mean4|
 |-----|--------|-----|-----|-----|-----|
 |1|Placing|Grippers|Manually|Robotic arm|Hoppers|
-|2|Colour Sensing|Photo-voltaic Sensors|Infrared sensors|Image processing|
+|2|Colour Sensing|Photo-voltaic Sensors|RGB sensors|Image processing|
 |3|Alert signal|Buzzer|Voice|LED|Message|
 |4|Display|Screen|Message|Email|Voice|
 
 ## Concept designs
 
 ### Concept 1
-
-![33](https://user-images.githubusercontent.com/47177845/52682815-c6ccf000-2f66-11e9-8aaa-403401b9a891.jpg)
+![](blob:https://web.whatsapp.com/23a0e94b-69b7-4319-b78a-94e8c05a98e4)
 
 The hoppers keep the storage of the unsorted marbles which rolls one by one near the photo-voltaic sensors for sensing. After sensing, the stepper motor rotates to an angle where the storage of the colour to be sorted is present. The marble rolls down there and gets sorted. At the end of the process LED signal shows the end of the process and the display screen counts the number of marbles sorted.
 
