@@ -75,6 +75,6 @@ The marbles are placed over the conveyer belt by the robotic arm for the colour 
 
 ### Concept 4
 
-![444](https://user-images.githubusercontent.com/47177845/52853584-08fe5900-3142-11e9-9c49-37fcc23427d0.jpg)
+![444](https://user-images.githubusercontent.com/47177845/52853893-ec165580-3142-11e9-9a7f-402f72947932.jpg)
 
 The tube holds the unsorted marbles and releases one by one the marbles over the conveyer belt, which moves near the grippe. The gripper then senses the colour due to presence of colour sensors within it and stores in itself where the assigned slot for that colour is. It gives a buzzer sound for end of process.
