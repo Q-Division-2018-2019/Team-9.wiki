@@ -34,9 +34,7 @@ Devise a sorting machine which sorts **multi-color** marbles **as soon as possib
 |Display|Display an alert signal after all the marbles get sorted and the number of marbles of each color.|
 ###  Function tree
 
-
-![](https://user-images.githubusercontent.com/46927928/52570394-54122680-2e39-11e9-9646-899f627d2657.png)
-
+![](https://user-images.githubusercontent.com/46927928/52851777-fa617300-313c-11e9-916e-bfb40949d31b.png)
 
 ### The glass box representation of the system in terms of functional blocks 
 
