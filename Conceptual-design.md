@@ -69,12 +69,10 @@ Unsorted marbles are put for sorting manually. After the colour sensing by colou
 
 ### Concept 3
  
-![333](https://user-images.githubusercontent.com/47177845/52854040-4b746580-3143-11e9-9634-db383bfc6855.jpg)
-
+![](https://user-images.githubusercontent.com/46927928/52854313-0a308580-3144-11e9-8b6e-d3e42307bc48.jpg)
 The marbles are placed over the conveyer belt by the robotic arm for the colour sensing by infrared sensors. The gate which is coded for the particular colour closes which are over the conveyer belt and hence sorts the marbles. It gives an message on the device it is connected to about the completion of process and the marble numbers.
 
 ### Concept 4
 
-![444](https://user-images.githubusercontent.com/47177845/52853893-ec165580-3142-11e9-9a7f-402f72947932.jpg)
-
+![](https://user-images.githubusercontent.com/46927928/52854387-4237c880-3144-11e9-997a-8a5f8a273855.jpg)
 The tube holds the unsorted marbles and releases one by one the marbles over the conveyer belt, which moves near the grippe. The gripper then senses the colour due to presence of colour sensors within it and stores in itself where the assigned slot for that colour is. It gives a buzzer sound for end of process.
