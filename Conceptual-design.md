@@ -28,7 +28,7 @@ Devise a sorting machine which sorts **multi-color** marbles **as soon as possib
 ### User-System Interaction Table 
 |Functions|Sub-functions|
 |---------|-------------|
-|Placing|To store the marbles and dispense each marble one by one.|
+|Storing|To store the marbles and dispense each marble one by one.|
 |Sensing|To identify the color of marble.|
 |Storing|To store the marble in a given container on the basis of identified color.|
 |Display|Display an alert signal after all the marbles get sorted and the number of marbles of each color.|
@@ -48,7 +48,7 @@ Devise a sorting machine which sorts **multi-color** marbles **as soon as possib
 
 |Sl.no|Function|Mean1|Mean2|Mean3|Mean4|
 |-----|--------|-----|-----|-----|-----|
-|1|Placing|Grippers|Manually|Robotic arm|Hoppers|
+|1|Placing the stored unsorted marbles|Grippers|Manually|Robotic arm|Hoppers|
 |2|Colour Sensing|Photo-voltaic Sensors|RGB sensors|Image processing|
 |3|Alert signal|Buzzer|Voice|LED|Message|
 |4|Display|Screen|Message|Email|Voice|
@@ -59,20 +59,36 @@ Devise a sorting machine which sorts **multi-color** marbles **as soon as possib
 
 ![111](https://user-images.githubusercontent.com/47177845/52853563-f97f1000-3141-11e9-82a6-e70b9730e4fb.jpg)
 
-The hoppers keep the storage of the unsorted marbles which rolls one by one near the photo-voltaic sensors for sensing. After sensing, the stepper motor rotates to an angle where the storage of the colour to be sorted is present. The marble rolls down there and gets sorted. At the end of the process LED signal shows the end of the process and the display screen counts the number of marbles sorted.
+* Hoppers
+* Photo voltaic sensors
+* LED for alert signal
+* Display screen
+The hoppers stores the unsorted marbles which rolls one by one near the photo-voltaic sensors for sensing. After sensing, the stepper motor rotates to an angle where the storage of the colour to be sorted is present. The marble rolls down there and gets sorted. At the end of the process LED signal shows the end of the process and the display screen counts the number of marbles sorted.
 
 ### Concept 2
 
 ![222](https://user-images.githubusercontent.com/47177845/52853568-fc7a0080-3141-11e9-9757-9614ef0a3d97.jpg)
 
-Unsorted marbles are put for sorting manually. After the colour sensing by colour sensors, the marble is pushed out of the box and the from mover makes the marble roll over the slide which has gates opening for each colour over the slide and hence collects the marbles. It gives a voice message for the completion of the task and the count for number of marbles sorted.
+* Manual placing
+* Color sensors
+* Voice alert
+* Voice message
+Unsorted marbles are put for sorting manually. After the colour sensing by colour sensors, the marble is pushed out of the box and gets rolled over the slide. The slide has gate opening for each colour over the slide which according to the sensed color  opens and and throws the marble on the suitable container. It gives a voice message after the completion of task and the count for number of marbles sorted.
 
 ### Concept 3
  
 ![](https://user-images.githubusercontent.com/46927928/52854313-0a308580-3144-11e9-8b6e-d3e42307bc48.jpg)
-The marbles are placed over the conveyer belt by the robotic arm for the colour sensing by infrared sensors. The gate which is coded for the particular colour closes which are over the conveyer belt and hence sorts the marbles. It gives an message on the device it is connected to about the completion of process and the marble numbers.
+
+* Robotic Arm
+* RGB sensors
+* Message display
+The marbles are placed over the conveyer belt by the robotic arm for the colour sensing by RGB sensors. The gate which is coded for the particular colour closes which are over the conveyer belt and hence sorts the marbles. It gives a message on the device it is connected to about the completion of process and the marble numbers.
 
 ### Concept 4
 
 ![](https://user-images.githubusercontent.com/46927928/52854387-4237c880-3144-11e9-997a-8a5f8a273855.jpg)
-The tube holds the unsorted marbles and releases one by one the marbles over the conveyer belt, which moves near the grippe. The gripper then senses the colour due to presence of colour sensors within it and stores in itself where the assigned slot for that colour is. It gives a buzzer sound for end of process.
+
+* Grippers
+* Color sensors
+* Buzzer
+The tube holds the unsorted marbles and releases one by one the marbles over the conveyer belt, which moves near the grippe. The gripper then senses the colour due to presence of colour sensors within it and stores in itself where the assigned slot for that colour is. It gives a buzzer sound after end of process.
