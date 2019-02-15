@@ -62,6 +62,8 @@ Devise a sorting machine which sorts **multi-color** marbles **as soon as possib
 * Photo voltaic sensors
 * LED for alert signal
 * Display screen
+
+
 The hoppers stores the unsorted marbles which rolls one by one near the photo-voltaic sensors for sensing. After sensing, the stepper motor rotates to an angle where the storage of the colour to be sorted is present. The marble rolls down there and gets sorted. At the end of the process LED signal shows the end of the process and the display screen counts the number of marbles sorted.
 
 ### Concept 2
@@ -72,6 +74,8 @@ The hoppers stores the unsorted marbles which rolls one by one near the photo-vo
 * Color sensors
 * Voice alert
 * Voice message
+
+
 Unsorted marbles are put for sorting manually. After the colour sensing by colour sensors, the marble is pushed out of the box and gets rolled over the slide. The slide has gate opening for each colour over the slide which according to the sensed color  opens and and throws the marble on the suitable container. It gives a voice message after the completion of task and the count for number of marbles sorted.
 
 ### Concept 3
@@ -81,6 +85,8 @@ Unsorted marbles are put for sorting manually. After the colour sensing by colou
 * Robotic Arm
 * RGB sensors
 * Message display
+
+
 The marbles are placed over the conveyer belt by the robotic arm for the colour sensing by RGB sensors. The gate which is coded for the particular colour closes which are over the conveyer belt and hence sorts the marbles. It gives a message on the device it is connected to about the completion of process and the marble numbers.
 
 ### Concept 4
@@ -90,4 +96,6 @@ The marbles are placed over the conveyer belt by the robotic arm for the colour 
 * Grippers
 * Color sensors
 * Buzzer
+
+
 The tube holds the unsorted marbles and releases one by one the marbles over the conveyer belt, which moves near the grippe. The gripper then senses the colour due to presence of colour sensors within it and stores in itself where the assigned slot for that colour is. It gives a buzzer sound after end of process.
