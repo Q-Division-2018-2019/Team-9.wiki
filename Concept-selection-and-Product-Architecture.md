@@ -84,10 +84,10 @@ Spatial Interactions:Geometrical dimensions,degrees of freedom,tolerances,and co
 
 | |Sub System 2|Sub System 3|Sub System 4|
 |-|------------|------------|------------|
-|Energy Interaction||||
-|Data Interaction||||
-|Material Interaction||||
-|Spatial Interaction||||
+|Energy Interaction|0|0|0|
+|Data Interaction|0|0|0|
+|Material Interaction|1|1|0|
+|Spatial Interaction|1|0|0|
 Explanation:
 
 
@@ -95,10 +95,10 @@ Explanation:
 
 | |Sub System 1|Sub System 3|Sub System 4|
 |-|------------|------------|------------|
-|Energy Interaction||||
-|Data Interaction||||
-|Material Interaction||||
-|Spatial Interaction||||
+|Energy Interaction|0|0|0|
+|Data Interaction|0|1|1|
+|Material Interaction|1|1|0|
+|Spatial Interaction|1|1|0|
 Explanation:
 
 
@@ -106,19 +106,19 @@ Explanation:
 
 | |Sub System 1|Sub System 2|Sub System 4|
 |-|------------|------------|------------|
-|Energy Interaction||||
-|Data Interaction||||
-|Material Interaction||||
-|Spatial Interaction||||
+|Energy Interaction|0|0|0|
+|Data Interaction|0|1|0|
+|Material Interaction|1|1|0|
+|Spatial Interaction|0|1|1|
 Explanation:
 
 ### Sub System 4
 | |Sub System 1|Sub System 2|Sub System 3|
 |-|------------|------------|------------|
-|Energy Interaction||||
-|Data Interaction||||
-|Material Interaction||||
-|Spatial Interaction||||
+|Energy Interaction|0|0|0|
+|Data Interaction|0|1|0|
+|Material Interaction|0|0|0|
+|Spatial Interaction|0|0|1|
 Explanation:
 
 
