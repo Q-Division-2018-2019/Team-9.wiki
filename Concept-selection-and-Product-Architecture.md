@@ -34,26 +34,26 @@
 
 |Design Idea No.|Objective|Score given|Justification|
 |---------------|---------|----------|-------------|
-|1|Multicolour|||
-||Speed|||
-||Ease of use|||
-||Compact|||
-||Portable|||
-|2|Multicolour|||
-||Speed|||
-||Ease of use|||
-||Compact|||
-||Portable|||
-|3|Multicolour|||
-||Speed|||
-||Ease of use|||
-||Compact|||
-||Portable|||
-|4|Multicolour|||
-||Speed|||
-||Ease of use|||
-||Compact|||
-||Portable|||
+|1|Multicolour|+||
+||Speed|+||
+||Ease of use|++||
+||Compact|+||
+||Portable|-||
+|2|Multicolour|+||
+||Speed|+||
+||Ease of use|-||
+||Compact|++||
+||Portable|+||
+|3|Multicolour|Datum||
+||Speed|Datum||
+||Ease of use|Datum||
+||Compact|Datum||
+||Portable|Datum||
+|4|Multicolour|-||
+||Speed|--||
+||Ease of use|+||
+||Compact|-||
+||Portable|--||
 
 ## Selected Design
 
