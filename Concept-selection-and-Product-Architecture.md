@@ -50,10 +50,10 @@
 ||Compact|Datum||
 ||Portable|Datum||
 |4|Multicolour|-||
-||Speed|--||
-||Ease of use|+||
-||Compact|-||
-||Portable|--||
+||Speed|--|It takes time for the gear to move down and up.|
+||Ease of use|+|The strength of materials and mechanism used are difficult to be understood.|
+||Compact|-|The support system and the conveyer belt requires huge space.|
+||Portable|--|While moving, the gears dislocation may affect the working of the machine.|
 
 ## Selected Design
 
