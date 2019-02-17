@@ -67,7 +67,7 @@ Based on the information gathered through interaction with client, initial surve
 
 Problem definition version 1.1
 
-Devise a sorting machine which sorts **multicolour** marbles **as soon as possible** with a **portable** system.
+Devise a sorting machine which sorts **multicolour** marbles **as soon as possible**. The machine **use should be easily understood**. It should be a **compact** and **portable machine**.
 
 ### 1.3 Identify constraints
 
@@ -81,8 +81,7 @@ Devise a sorting machine which sorts **multicolour** marbles **as soon as possib
   
 Problem definition version 1.2
 
-Devise a sorting machine which sorts **multicolour** marbles **as soon as possible** with a **portable** system.
- The machine should sort around **5-6 marbles per minute** of at least **5 colours**. The weight of the machine is around **2-3kg** with dimensions of around **`40*25*40` c.cms**. The marble to be sorted should not exceed **diameter of 4cm** and **weight of around 5gms**.
+Devise a sorting machine which sorts **multicolour** marbles **as soon as possible**. The machine **use should be easily understood**. It should be a **compact** and **portable machine**.The machine should sort around **5-6 marbles per minute** of at least **5 colours**. The weight of the machine is around **2-3kg** with dimensions of around **`40*25*40` c.cms**. The marble to be sorted should not exceed **diameter of 4cm** and **weight of around 5gms**.
 
 ### 1.4 Establish functions
 
@@ -93,5 +92,4 @@ Devise a sorting machine which sorts **multicolour** marbles **as soon as possib
 
 Problem definition version 1.3
 
-Devise a sorting machine which sorts **multicolour** marbles **as soon as possible** with a **portable** system.
- The machine should sort around **5-6 items per minute** of at least **5 colours**. The weight of the machine is around **2-3kg** with dimensions of around **`40*25*40` c.cms**.The marble to be sorted should not exceed **diameter of 4cm** and **weight of around 5gms**. The unsorted marbles are picked and placed **by robotic arm** which after being sensed gets collected in **assigned container** and provides an **alert signal** at the end of the process.Also **count the number of marbles of each colour** that are sorted.
+Devise a sorting machine which sorts **multicolour** marbles **as soon as possible**. The machine **use should be easily understood**. It should be a **compact** and **portable machine**.The machine should sort around **5-6 items per minute** of at least **5 colours**. The weight of the machine is around **2-3kg** with dimensions of around **`40*25*40` c.cms**.The marble to be sorted should not exceed **diameter of 4cm** and **weight of around 5gms**. The unsorted marbles are picked and placed **by robotic arm** which after being sensed gets collected in **assigned container** and provides an **alert signal** at the end of the process.Also **count the number of marbles of each colour** that are sorted.
