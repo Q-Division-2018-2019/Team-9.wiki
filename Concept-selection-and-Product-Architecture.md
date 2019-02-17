@@ -40,10 +40,10 @@
 ||Compact|+|It can be confined to a small area be using small lengths for sliding and the containers in near by area.|
 ||Portable|-|The hoppers and stepper motor might get distorted while moving the system.|
 |2|Multicolour|+||
-||Speed|+||
-||Ease of use|-||
-||Compact|++||
-||Portable|+||
+||Speed|+|The transfer of marbles and the pushing of tubes need time.|
+||Ease of use|-|The components need to be made very precise which is difficult.|
+||Compact|++|It requires very less space for storage and the sensing unit.|
+||Portable|+|It can be easily moved from one place to another.|
 |3|Multicolour|Datum||
 ||Speed|Datum||
 ||Ease of use|Datum||
