@@ -7,6 +7,9 @@
 |----------|---------|-------------|-------------|-------------|-------------|
 |Multicolor||||||
 |Speed||||||
+|Ease of Use||||||
+|Compact||||||
+|Portable||||||
 
 
 ## Justification of Pugh chart
