@@ -86,10 +86,11 @@ Spatial Interactions:Geometrical dimensions,degrees of freedom,tolerances,and co
 |-|------------|------------|------------|
 |Energy Interaction|0|0|0|
 |Data Interaction|0|0|0|
-|Material Interaction|1|1|0|
+|Material Interaction|1|0|0|
 |Spatial Interaction|1|0|0|
-Explanation:
 
+
+Explanation:Sub system 1 and Sub system 2 have material as well as spatial interaction because the stored balls need to be take to the sensing unit for color identification.
 
 ### Sub System 2
 
@@ -99,7 +100,9 @@ Explanation:
 |Data Interaction|0|1|1|
 |Material Interaction|1|1|0|
 |Spatial Interaction|1|1|0|
-Explanation:
+
+
+Explanation: Sub system 1 and sub system 2 have material and spatial interaction because the marbles in the storing unit need to be transferred to the sensing unit. Sub system 2 and sub system 3 have data, spatial and material interaction because the sorted marbles need to be taken to the sorting unit to place it in the right container according to its identified color. Sub system 2 and sub system 4 have data interaction because the the display unit should count the number of sorted marbles as well as display each sorted marble with its identified color.  
 
 
 ### Sub System 3
@@ -108,9 +111,11 @@ Explanation:
 |-|------------|------------|------------|
 |Energy Interaction|0|0|0|
 |Data Interaction|0|1|0|
-|Material Interaction|1|1|0|
+|Material Interaction|0|1|0|
 |Spatial Interaction|0|1|1|
-Explanation:
+
+
+Explanation:  Sub system 2 and sub system 3 have data, spatial and material interaction because the unsorted marbles need to be sensed on the basis of its color.Sub system 3 and sub system 4 have spatial interaction. 
 
 ### Sub System 4
 | |Sub System 1|Sub System 2|Sub System 3|
@@ -119,7 +124,10 @@ Explanation:
 |Data Interaction|0|1|0|
 |Material Interaction|0|0|0|
 |Spatial Interaction|0|0|1|
-Explanation:
+
+
+Explanation: Sub system 2 and sub system 4 have data interaction because the the display unit should count the number of sorted marbles as well as display each sorted marble with its identified color.Sub system 3 and sub system 4 have spatial interaction. 
+
 
 
 
