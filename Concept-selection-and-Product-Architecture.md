@@ -63,6 +63,11 @@
 
 ![screenshot 7](https://user-images.githubusercontent.com/46946519/52909140-36b1e200-32a9-11e9-93b1-6a746cae9e26.png)
 
+## Functional tree vs Component Hierarchy
+
+![](https://user-images.githubusercontent.com/46927928/52909276-467ef580-32ac-11e9-9d0f-9222db3a4f3a.png)
+
+
 ## Identified list of sub systems 
 
 |SI No|Sub System name|
@@ -136,7 +141,3 @@ Explanation: Sub system 2 and sub system 4 have data interaction because the the
 
 
 
-## Functional tree vs Component Hierarchy
-
-![](https://user-images.githubusercontent.com/46927928/52909276-467ef580-32ac-11e9-9d0f-9222db3a4f3a.png)
-## System Interaction details table
