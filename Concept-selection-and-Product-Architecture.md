@@ -34,11 +34,11 @@
 
 |Design Idea No.|Objective|Score given|Justification|
 |---------------|---------|----------|-------------|
-|1|Multicolour|+||
-||Speed|+||
-||Ease of use|++||
-||Compact|+||
-||Portable|-||
+|1|Multicolour|+|It can sort |
+||Speed|+|It requires only rotation of slider time.|
+||Ease of use|++|Easily the components working can ne understood as it uses all simple mechanisms.|
+||Compact|+|It can be confined to a small area be using small lengths for sliding and the containers in near by area.|
+||Portable|-|The hoppers and stepper motor might get distorted while moving the system.|
 |2|Multicolour|+||
 ||Speed|+||
 ||Ease of use|-||
