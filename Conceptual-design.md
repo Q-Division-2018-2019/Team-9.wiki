@@ -49,8 +49,9 @@ Devise a sorting machine which sorts **multi-color** marbles **as soon as possib
 |-----|--------|-----|-----|-----|-----|
 |1|Placing the stored unsorted marbles|Grippers|Manually|Robotic arm|Hoppers|
 |2|Colour Sensing|Photo-voltaic Sensors|RGB sensors|Image processing|
-|3|Alert signal|Buzzer|Voice|LED|Message|
-|4|Display|Screen|Message|Email|Voice|
+|3|Sorting marbles|Sliding gates|Stepper motor|Bevel gears|
+|4|Alert signal|Buzzer|Voice|LED|Message|
+|5|Display|Screen|Message|Email|Voice|
 
 ## Concept designs
 
