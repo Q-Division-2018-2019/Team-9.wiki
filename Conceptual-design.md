@@ -39,7 +39,7 @@ Devise a sorting machine which sorts **multi-color** marbles **as soon as possib
 
 ### The glass box representation of the system in terms of functional blocks 
 
-C:\Users\srikar pattipati\Pictures\Screenshots
+![](https://user-images.githubusercontent.com/46933982/52912220-6c1ff500-32d4-11e9-9b04-9c35aa19664f.png)
 
 
 ### Morphological chart by exploring the other alternative means of achieving the functions
