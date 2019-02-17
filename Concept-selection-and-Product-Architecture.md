@@ -11,6 +11,13 @@
 
 ## Identified list of sub systems 
 
+|SI No|Sub System name|
+|-----|---------------|
+|1|Storing and placing unit|
+|2|Sensing unit|
+|3|storing unit|
+|4|displaying unit|
+
 
 ## Functional tree vs Component Hierarchy
 
