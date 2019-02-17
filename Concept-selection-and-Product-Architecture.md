@@ -32,6 +32,29 @@
 
 ## Justification of Pugh chart
 
+|Design Idea No.|Objective|Score given|Justification|
+|---------------|---------|----------|-------------|
+|1|Multicolour|||
+||Speed|||
+||Ease of use|||
+||Compact|||
+||Portable|||
+|2|Multicolour|||
+||Speed|||
+||Ease of use|||
+||Compact|||
+||Portable|||
+|3|Multicolour|||
+||Speed|||
+||Ease of use|||
+||Compact|||
+||Portable|||
+|4|Multicolour|||
+||Speed|||
+||Ease of use|||
+||Compact|||
+||Portable|||
+
 ## Selected Design
 
 ## Clustering of sub-function and functions in to sub system in glass box/function tree.
