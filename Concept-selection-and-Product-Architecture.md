@@ -126,5 +126,5 @@ Explanation:
 
 ## Functional tree vs Component Hierarchy
 
-
+![](https://user-images.githubusercontent.com/46927928/52909276-467ef580-32ac-11e9-9d0f-9222db3a4f3a.png)
 ## System Interaction details table
