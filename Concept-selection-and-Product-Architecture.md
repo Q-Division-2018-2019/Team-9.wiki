@@ -10,25 +10,25 @@
 
 |Objectives|Weightage|
 |----------|---------|
-|Multicolor||
-|Speed||
-|Ease of use||
-|Compact||
-|Portable||
+|Multicolor|9|
+|Speed|8|
+|Ease of use|7|
+|Compact|5|
+|Portable|4|
 
 ## PUGH Chart
 
 |Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |----------|---------|-------------|-------------|-------------|-------------|
-|Multicolor||||||
-|Speed||||||
-|Ease of Use||||||
-|Compact||||||
-|Portable||||||
-|Cost||||||
-|+Score||||||
-|-Score||||||
-|Total||||||
+|Multicolor|9|+|+|Datum|-|
+|Speed|8|+|+|Datum|--|
+|Ease of Use|7|++|-|Datum|+|
+|Compact|5|+|++|Datum|-|
+|Portable|4|-|+|Datum|--|
+|+Score||+36|+31|0|+7|
+|-Score||-4|-7|0|-38|
+|Total||+32|+26|0|-31|
+
 
 ## Justification of Pugh chart
 
