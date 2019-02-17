@@ -20,12 +20,12 @@
 
 |Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |----------|---------|-------------|-------------|-------------|-------------|
-|Multicolor|9|+|+|Datum|-|
+|Multicolor|9|+|+|Datum|+|
 |Speed|8|+|+|Datum|--|
 |Ease of Use|7|++|-|Datum|+|
 |Compact|5|+|++|Datum|-|
 |Portable|4|-|+|Datum|--|
-|+Score||+36|+31|0|+7|
+|+Score||+36|+31|0|+16|
 |-Score||-4|-7|0|-38|
 |Total||+32|+26|0|-31|
 
@@ -34,12 +34,12 @@
 
 |Design Idea No.|Objective|Score given|Justification|
 |---------------|---------|----------|-------------|
-|1|Multicolour|+|It can sort |
+|1|Multicolour|+|It can sort multicolors. |
 ||Speed|+|It requires only rotation of slider time.|
 ||Ease of use|++|Easily the components working can ne understood as it uses all simple mechanisms.|
 ||Compact|+|It can be confined to a small area be using small lengths for sliding and the containers in near by area.|
 ||Portable|-|The hoppers and stepper motor might get distorted while moving the system.|
-|2|Multicolour|+||
+|2|Multicolour|+|It can sort multicolors.|
 ||Speed|+|The transfer of marbles and the pushing of tubes need time.|
 ||Ease of use|-|The components need to be made very precise which is difficult.|
 ||Compact|++|It requires very less space for storage and the sensing unit.|
@@ -49,13 +49,15 @@
 ||Ease of use|Datum||
 ||Compact|Datum||
 ||Portable|Datum||
-|4|Multicolour|-||
+|4|Multicolour|+|It can sort multicolors.|
 ||Speed|--|It takes time for the gear to move down and up.|
 ||Ease of use|+|The strength of materials and mechanism used are difficult to be understood.|
 ||Compact|-|The support system and the conveyer belt requires huge space.|
 ||Portable|--|While moving, the gears dislocation may affect the working of the machine.|
 
 ## Selected Design
+
+![](https://user-images.githubusercontent.com/47177845/52853563-f97f1000-3141-11e9-82a6-e70b9730e4fb.jpg)
 
 ## Clustering of sub-function and functions in to sub system in glass box/function tree.
 
@@ -69,6 +71,8 @@
 |2|Sensing unit|
 |3|Sorting unit|
 |4|Displaying unit|
+
+## System Interaction details table
 
 Interaction details:
 
