@@ -57,8 +57,10 @@ Priority among various objectives is set through a technique called Pair-wise Co
 
 Rank the objectives in order of decreasing value of importance and the list is
 
-1. Multicolour
+1. Multicolor
 1. Speed
+1. Ease of use
+1. Compact
 1. Portable
  
 Based on the information gathered through interaction with client, initial survey and completing phase phase 1.1 the problem definition is formulated as follows
