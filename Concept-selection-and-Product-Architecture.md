@@ -10,7 +10,10 @@
 |Ease of Use||||||
 |Compact||||||
 |Portable||||||
-
+|Cost||||||
+|+Score||||||
+|-Score||||||
+|Total||||||
 
 ## Justification of Pugh chart
 
