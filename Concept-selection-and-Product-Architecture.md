@@ -15,8 +15,8 @@
 |-----|---------------|
 |1|Storing and placing unit|
 |2|Sensing unit|
-|3|storing unit|
-|4|displaying unit|
+|3|Sorting unit|
+|4|Displaying unit|
 
 
 ## Functional tree vs Component Hierarchy
