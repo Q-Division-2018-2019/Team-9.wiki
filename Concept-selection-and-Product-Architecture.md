@@ -1,5 +1,20 @@
+## Below are the prioritized objectives
+
+1. Multicolor
+1. Speed
+1. Ease of use
+1. Compact
+1. Portable
+
 ## Weights assigned to prioritized objectives
 
+|Objectives|Weightage|
+|----------|---------|
+|Multicolor||
+|Speed||
+|Ease of use||
+|Compact||
+|Portable||
 
 ## PUGH Chart
 
