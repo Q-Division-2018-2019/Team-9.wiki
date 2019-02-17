@@ -18,7 +18,13 @@
 |3|Sorting unit|
 |4|Displaying unit|
 
+Interaction details:
 
+Material Interactions:Solids,Liquids,and Gases that flow from one system to  next.
+Energy Interactions:Energies that must be transmitted or shielded between subsystems.
+Data Interactions:Signals(tactile,acoustic,electrical,visual,etc) that must be processed from one subsystem to the next.
+Spatial Interactions:Geometrical dimensions,degrees of freedom,tolerances,and constraints that must be maintained between the subsystems
+ 
 ## Functional tree vs Component Hierarchy
 
 
