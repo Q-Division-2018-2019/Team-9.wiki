@@ -27,6 +27,8 @@ Energy Interactions:Energies that must be transmitted or shielded between subsys
 Data Interactions:Signals(tactile,acoustic,electrical,visual,etc) that must be processed from one subsystem to the next.
 
 Spatial Interactions:Geometrical dimensions,degrees of freedom,tolerances,and constraints that must be maintained between the subsystems
+
+|Sub System 1|
  
 ## Functional tree vs Component Hierarchy
 
