@@ -57,8 +57,7 @@
 
 ## Selected Design
 
-![](https://user-images.githubusercontent.com/47177845/52853563-f97f1000-3141-11e9-82a6-e70b9730e4fb.jpg)
-
+![](https://user-images.githubusercontent.com/46946519/54657455-8fb2a700-4aef-11e9-8c26-25d351783d45.jpg)
 ## Clustering of sub-function and functions in to sub system in glass box/function tree.
 
 ![](https://user-images.githubusercontent.com/46946519/54656751-e5398480-4aec-11e9-90be-c81e3c4750cb.png)
