@@ -19,7 +19,7 @@
 |What age group of people are expected to use this machine?|People above the age group of 3 years|constraint|
 |Do you want an alert signal at the end of the sorting?|Yes|Function|
 |Do you want the machine to pick and place the marble by itself or you want it to be done manually?|It should pick and place marbles by itself near the colour sensor|Function| 
-|Do you want the machine to count the marbles of each colour?|yes|Function|
+|Do you want the machine to count the marbles of each colour?|No|Function|
 |Where should the colour sensed marbles be collected?|After sensing, the marble must get collected in particular storage containers assigned|Function|
 
 ***
@@ -87,9 +87,8 @@ Devise a sorting machine which sorts **multicolour** marbles **as soon as possib
 
  1.  Alert signal at the end of process
 1.  Marbles should be picked and placed by machine itself for colour sensing
-1. Colour sensed marble should get collected in the assigned container
- 1. Machine must count the number of marbles of each colour. 
+1. Colour sensed marble should get collected in the assigned container 
 
 Problem definition version 1.3
 
-Devise a sorting machine which sorts **multicolour** marbles **as soon as possible**. The machine **use should be easily understood**. It should be a **compact** and **portable machine**.The machine should sort around **5-6 items per minute** of at least **5 colours**. The weight of the machine is around **2-3kg** with dimensions of around **`40*25*40` c.cms**.The marble to be sorted should not exceed **diameter of 4cm** and **weight of around 5gms**.The unsorted marbles are placed in a container near colour sensors which after being sensed gets **collected in assigned container** and provides an **alert signal** at the end of the process.Also **count the number of marbles of each color** that are sorted.
+Devise a sorting machine which sorts **multicolour** marbles **as soon as possible**. The machine **use should be easily understood**. It should be a **compact** and **portable machine**.The machine should sort around **5-6 items per minute** of at least **5 colours**. The weight of the machine is around **2-3kg** with dimensions of around **`40*25*40` c.cms**.The marble to be sorted should not exceed **diameter of 4cm** and **weight of around 5gms**.The unsorted marbles are placed in a container near colour sensors which after being sensed gets **collected in assigned container** and provides an **alert signal** at the end of the process.
