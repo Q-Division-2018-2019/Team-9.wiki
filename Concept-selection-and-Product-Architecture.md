@@ -64,7 +64,7 @@
 ![](https://user-images.githubusercontent.com/46946519/54656751-e5398480-4aec-11e9-90be-c81e3c4750cb.png)
 ## Functional tree vs Component Hierarchy
 
-![](https://user-images.githubusercontent.com/46927928/52909276-467ef580-32ac-11e9-9d0f-9222db3a4f3a.png)
+![](https://user-images.githubusercontent.com/46946519/54656974-b53eb100-4aed-11e9-8062-e8665e338723.png)
 
 
 ## Identified list of sub systems 
