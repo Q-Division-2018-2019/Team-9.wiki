@@ -23,7 +23,6 @@ Devise a sorting machine which sorts **multi-color** marbles **as soon as possib
 |2|Sensing the color|
 |3|Storing it on the basis of identified color|
 |4|Signal after the completion|
-|5|Counting and displaying the number of marbles|
 
 ### User-System Interaction Table 
 |Functions|Sub-functions|
@@ -31,7 +30,7 @@ Devise a sorting machine which sorts **multi-color** marbles **as soon as possib
 |Storing|To store the marbles and dispense each marble one by one.|
 |Sensing|To identify the color of marble.|
 |Storing|To store the marble in a given container on the basis of identified color.|
-|Display|Display an alert signal after all the marbles get sorted and the number of marbles of each color.|
+|Display|Display an alert signal after all the marbles get sorted.|
 ###  Function tree
 
 
@@ -50,7 +49,6 @@ Devise a sorting machine which sorts **multi-color** marbles **as soon as possib
 |2|Colour Sensing|Photo-voltaic Sensors|RGB sensors|Image processing|
 |3|Sorting marbles|Sliding gates|Stepper motor|Bevel gears|
 |4|Alert signal|Buzzer|Voice|LED|Message|
-|5|Display|Screen|Message|Email|Voice|
 
 ## Concept designs
 
@@ -61,10 +59,9 @@ Devise a sorting machine which sorts **multi-color** marbles **as soon as possib
 * Hoppers
 * Photo voltaic sensors
 * LED for alert signal
-* Display screen
 
 
-The hoppers stores the unsorted marbles which rolls one by one near the photo-voltaic sensors for sensing. After sensing, the stepper motor rotates to an angle where the storage of the colour to be sorted is present. The marble rolls down there and gets sorted. At the end of the process LED signal shows the end of the process and the display screen counts the number of marbles sorted.
+The hoppers stores the unsorted marbles which rolls one by one near the photo-voltaic sensors for sensing. After sensing, the stepper motor rotates to an angle where the storage of the colour to be sorted is present. The marble rolls down there and gets sorted. At the end of the process LED signal shows the end of the process.
 
 ### Concept 2
 
@@ -73,10 +70,9 @@ The hoppers stores the unsorted marbles which rolls one by one near the photo-vo
 * Manual placing
 * Color sensors
 * Voice alert
-* Voice message
 
 
-Unsorted marbles are put for sorting manually. After the colour sensing by colour sensors, the marble is pushed out of the box and gets rolled over the slide. The slide has gate opening for each colour over the slide which according to the sensed color  opens and and throws the marble on the suitable container. It gives a voice message after the completion of task and the count for number of marbles sorted.
+Unsorted marbles are put for sorting manually. After the colour sensing by colour sensors, the marble is pushed out of the box and gets rolled over the slide. The slide has gate opening for each colour over the slide which according to the sensed color  opens and and throws the marble on the suitable container.
 
 ### Concept 3
  
@@ -84,10 +80,10 @@ Unsorted marbles are put for sorting manually. After the colour sensing by colou
 
 * Robotic Arm
 * RGB sensors
-* Message display
+* Message alert
 
 
-The marbles are placed over the conveyer belt by the robotic arm for the colour sensing by RGB sensors. The gate which is coded for the particular colour closes which are over the conveyer belt and hence sorts the marbles. It gives a message on the device it is connected to about the completion of process and the marble numbers.
+The marbles are placed over the conveyer belt by the robotic arm for the colour sensing by RGB sensors. The gate which is coded for the particular colour closes which are over the conveyer belt and hence sorts the marbles. It gives a message on the device it is connected to that the marble is sorted.
 
 ### Concept 4
 
