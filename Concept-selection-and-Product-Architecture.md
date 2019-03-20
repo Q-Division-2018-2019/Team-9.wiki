@@ -110,7 +110,7 @@ Explanation:Sub system 1 and Sub system 2 have material as well as spatial inter
 |Spatial Interaction|1|1|0|
 
 
-Explanation: Sub system 1 and sub system 2 have material and spatial interaction because the marbles in the storing unit need to be transferred to the sensing unit. Sub system 2 and sub system 3 have data, spatial and material interaction because the sorted marbles need to be taken to the sorting unit to place it in the right container according to its identified color. Sub system 2 and sub system 4 have data interaction because the the display unit should count the number of sorted marbles as well as display each sorted marble with its identified color.  
+Explanation: Sub system 1 and sub system 2 have material and spatial interaction because the marbles in the storing unit need to be transferred to the sensing unit. Sub system 2 and sub system 3 have data, spatial and material interaction because the sorted marbles need to be taken to the sorting unit to place it in the right container according to its identified color. Sub system 2 and sub system 4 have data interaction because the the display unit should give signal that after the marble gets into the container. 
 
 
 ### Sub System 3
@@ -134,7 +134,7 @@ Explanation:  Sub system 2 and sub system 3 have data, spatial and material inte
 |Spatial Interaction|0|0|1|
 
 
-Explanation: Sub system 2 and sub system 4 have data interaction because the the display unit should count the number of sorted marbles as well as display each sorted marble with its identified color.Sub system 3 and sub system 4 have spatial interaction. 
+Explanation: Sub system 2 and sub system 4 have data interaction because the the display unit should give signal after the marble reaches its container.Sub system 3 and sub system 4 have spatial interaction. 
 
 
 
