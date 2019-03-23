@@ -4,7 +4,7 @@
 ![](https://user-images.githubusercontent.com/46946519/54658702-c50dc380-4af4-11e9-8569-4cc058020860.png)
 
 ### Circuit for subsystem 1
-![](https://user-images.githubusercontent.com/46927928/54659117-97c21500-4af6-11e9-9bf3-25157b2d6aed.png)
+![](https://user-images.githubusercontent.com/46927928/54862737-f68cc600-4d64-11e9-8662-8a81d3441012.png)
 ## SUBSYSTEM 2
 ### Flowchart for subsystem 2
 ![](https://user-images.githubusercontent.com/46946519/54658868-8cbab500-4af5-11e9-8e40-02d909f4ac98.png)
