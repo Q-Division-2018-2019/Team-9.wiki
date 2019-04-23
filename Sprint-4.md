@@ -1,7 +1,9 @@
-# NAME
+# SORTED MARBLES STORAGE PART
 ## FABRICATION PLAN
+1. 6 Acrylic sheet containers
 
-
+The acrylic sheets are sent for laser cutting and are fixed together using cyano acrylate glue to form a combined box which is divided into 4 square shaped containers.
+After the color of the marble is detected and it is aligned by the gate at a particular direction,it falls through the holes and falls into the containers. 
 
 
 ## INTERACTION ASPECT DETAILS
@@ -14,12 +16,5 @@
 
 
 Explanation: Sub system 2 and sub system 4 have data interaction because the the display unit should give signal after the marble reaches its container.Sub system 3 and sub system 4 have spatial interaction. 
-
-
-
-## PROGRAM
-
-
-
 
 ## SUBSYSTEM PHOTO
