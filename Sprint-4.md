@@ -30,4 +30,4 @@ Explanation: Sub system 2 and sub system 4 have data interaction because the the
 ![](https://user-images.githubusercontent.com/46927928/57191073-1d7f1000-6f3f-11e9-92af-14ff43aff7d1.png)
 
 ## DISPLAY THE NUMBER OF SORTED MARBLES
-![](https://user-images.githubusercontent.com/46927928/57191073-1d7f1000-6f3f-11e9-92af-14ff43aff7d1.png)
+![](https://user-images.githubusercontent.com/46927928/57191079-28d23b80-6f3f-11e9-837f-f26e3d0dd36c.png)
