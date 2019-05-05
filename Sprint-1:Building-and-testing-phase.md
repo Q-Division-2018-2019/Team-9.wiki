@@ -64,4 +64,4 @@ void loop()
 ![](https://user-images.githubusercontent.com/46927928/57191568-bfedc200-6f44-11e9-88e2-f6ff69e7d0ed.png)
 
 ## Functionality test
-All the unsorted marbles are stored in the storing phase.As soon as the system is turned ON,the second valve connected to the motor rotates and when the holes of the 1st and the 2nd valve collides, a marble falls into the sliding portion where further operations are performed.Thye functionality test was showed to our guide on 31st May. 
+All the unsorted marbles are stored in the storing phase.As soon as the system is turned ON,the second valve connected to the motor rotates and when the holes of the 1st and the 2nd valve collides, a marble falls into the sliding portion where further operations are performed.Thye functionality test was showed to our guide on 31st March. 
