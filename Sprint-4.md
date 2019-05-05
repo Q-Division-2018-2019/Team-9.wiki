@@ -2,7 +2,7 @@
 ## FABRICATION PLAN
 1. 6 Acrylic sheet containers
 
-The acrylic sheets are sent for laser cutting and are fixed together using cyano acrylate glue to form a combined box which is divided into 4 square shaped containers.
+The acrylic sheets are sent for **laser cutting** and are fixed together using **cyano acrylate glue** to form a combined box which is divided into 4 square shaped containers.
 After the color of the marble is detected and it is aligned by the gate at a particular direction,it falls through the holes and falls into the containers. 
 
 
