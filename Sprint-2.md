@@ -21,7 +21,8 @@ A marble is dropped into the sliding portion. The marble travels down. The gates
 
 Explanation: Sub system 1 and sub system 2 have material and spatial interaction because the marbles in the storing unit need to be transferred to the sensing unit. Sub system 2 and sub system 3 have data, spatial and material interaction because the sorted marbles need to be taken to the sorting unit to place it in the right container according to its identified color. Sub system 2 and sub system 4 have data interaction because the the display unit should give signal that after the marble gets into the container. 
 
-
+### COLOR SENSOR USED
+![](https://user-images.githubusercontent.com/46927928/57191758-a77ea700-6f46-11e9-8048-28da90bdfccb.jpg)
 
 ## PROGRAM
 const int s0=13;
@@ -199,3 +200,4 @@ void color()
 ## SUBSYSTEM PHOTO
 
 ![](https://user-images.githubusercontent.com/46927928/57191577-cb40ed80-6f44-11e9-8af1-c3b1846fe251.png)
+
