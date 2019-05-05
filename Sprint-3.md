@@ -5,8 +5,7 @@
 1. 2 aluminium sheet pieces
 1. 2 small high density foam
 1. Servo motor
-The acrylic sheet is sent for laser cutting. The high density foam sheet is used cut according to its appropriate size. The aluminium sheets are cut using the aluminium cutter. A hole is drilled at the sensor for 1 piece of the high density 
- foam sheet which serves the purpose of the gate. The aluminium sheet is placed on the acrylic sheet which acts as a barrier.The servo motor is placed at the base of the acrylic sheet and its shaft is fixed to the gate. Other two high density foam sheets are fixed at the corner using cyano acrylate glue to prevent the marble from falling at the corners. 
+The **acrylic sheet** is sent for** laser cutting**. The high density foam sheet is used cut according to its appropriate size. The **aluminium sheets** are cut using the **aluminium sheet cutter**. A hole is **drilled** at the sensor for 1 piece of the high density foam sheet which serves the purpose of the gate. The aluminium sheet is placed on the acrylic sheet which acts as a barrier.The servo motor is placed at the base of the acrylic sheet and its shaft is fixed to the gate. Other two high density foam sheets are fixed at the corner using **cyano acrylate** glue to prevent the marble from falling at the corners. 
 
 The marble after its color is sensed the gate aligns itself in the appropriate direction. The marble rolls over the sorted are to fall in its respective container.
 
@@ -154,3 +153,7 @@ void motor4()
 
 
 ## SUBSYSTEM PHOTO
+### IMAGE 1
+![](https://user-images.githubusercontent.com/46927928/57191596-fd524f80-6f44-11e9-89c6-9fd6831333f4.png)
+### IMAGE 2
+![](https://user-images.githubusercontent.com/46927928/57191599-07744e00-6f45-11e9-9d4d-1f4308d8f129.png)
