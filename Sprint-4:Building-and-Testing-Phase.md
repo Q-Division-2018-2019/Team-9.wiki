@@ -1,4 +1,5 @@
 # SORTED MARBLES STORAGE PART
+## Building Phase
 ## FABRICATION PLAN
 1. 6 Acrylic sheet containers
 
@@ -32,3 +33,6 @@ Explanation: Sub system 2 and sub system 4 have data interaction because the the
 
 ## 3.DISPLAY OF THE NUMBER OF SORTED MARBLES
 ![](https://user-images.githubusercontent.com/46927928/57191079-28d23b80-6f3f-11e9-837f-f26e3d0dd36c.png)
+
+## Functionality Test
+The marble after being sensed is aligned to a particular direction by the gate present in the sorting portion and falls in the storing portion through the holes present in the sorting part. After the marble falls, at any point of time if the display button in the operating devise is pressed, the number of sorted marbles is displayed.The functionality of this part was shown to our guide on 8th April.
