@@ -20,10 +20,14 @@ Explanation: Sub system 2 and sub system 4 have data interaction because the the
 ## SUBSYSTEM PHOTO
 
 ## INDICATION OF COLORS
+### BLUE
 ![](https://user-images.githubusercontent.com/46927928/57191050-dabd3800-6f3e-11e9-9f30-262cda9a5632.png)
-
+### RED
 ![](https://user-images.githubusercontent.com/46927928/57191052-e446a000-6f3e-11e9-8136-0e81e9ff5a7b.png)
-
+### GREEN
 ![](https://user-images.githubusercontent.com/46927928/57191067-0809e600-6f3f-11e9-9ad1-38145184c4f5.png)
+### YELLOW
+![](https://user-images.githubusercontent.com/46927928/57191073-1d7f1000-6f3f-11e9-92af-14ff43aff7d1.png)
 
-![](https://user-images.githubusercontent.com/46927928/57191067-0809e600-6f3f-11e9-9ad1-38145184c4f5.png)
+## DISPLAY THE NUMBER OF SORTED MARBLES
+![](https://user-images.githubusercontent.com/46927928/57191073-1d7f1000-6f3f-11e9-92af-14ff43aff7d1.png)
