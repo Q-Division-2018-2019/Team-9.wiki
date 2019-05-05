@@ -1,4 +1,5 @@
 # SORTING PORTION
+## Building Phase
 ## FABRICATION PLAN
 1. 1 acrylic sheet
 1. 3 5mm High density foam
@@ -157,3 +158,5 @@ void motor4()
 ![](https://user-images.githubusercontent.com/46927928/57191596-fd524f80-6f44-11e9-89c6-9fd6831333f4.png)
 ### IMAGE 2
 ![](https://user-images.githubusercontent.com/46927928/57191599-07744e00-6f45-11e9-9d4d-1f4308d8f129.png)
+## Functionality Test
+Just after the color of the marble is sensed, the gate in the sorting part opens first accoring to its particular direction and then only the gate in the sliding portion opens.The functionality of this subsystem was shown to our guide on 5th April. 
