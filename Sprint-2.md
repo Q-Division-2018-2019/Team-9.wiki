@@ -4,7 +4,7 @@
 1. Color sensor
 1. Connecting wires
 1. HIGH foam sheet gate
-The acrylic sheets are sent for laser cutting and are joined using cyano acrylate glue.2 Holes of thickness 2 mm are drilled for the wires to pass through it. Color sensor is placed at the base. The whole portion is covered using a black chart paper to prevent IR rays to pass inside the sensing portion when the marble is being sensed. Gates are high foam sheet are used to stop the marble.
+The acrylic sheets are sent for **laser cutting** and are joined using **cyano acrylate glue**.2 Holes of thickness 2 mm are **drilled** for the wires to pass through it. Color sensor is placed at the base. The whole portion is covered using a black chart paper to prevent IR rays to pass inside the sensing portion when the marble is being sensed. Gates are high foam sheet are used to stop the marble.
 
 A marble is dropped into the sliding portion. The marble travels down. The gates stop the path of the marble towards the end .Color sensor detects the color and the gate opens.  
 
@@ -197,3 +197,5 @@ void color()
 
 
 ## SUBSYSTEM PHOTO
+
+![](https://user-images.githubusercontent.com/46927928/57191577-cb40ed80-6f44-11e9-8af1-c3b1846fe251.png)
