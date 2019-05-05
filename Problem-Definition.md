@@ -7,7 +7,7 @@
 |Questions such as|Answers for the questions asked|This question helps the designer to|
 |-----------------|-------------------------------|-----------------------------------|
 |What kind of sorting is expected from the machine?|Sorting of marbles based on colour|Objective|          
-|How many items do you want to be sorted in a given time?|It should sort 5-6 marbles per minute|Objective|
+|How many items do you want to be sorted in a given time?|It should sort 3-4 marbles per minute|Objective|
 |Should the machine be portable or fixed at a particular point?|It should be portable|Objective|
 |How many colors should it sort?|It should sort at least 5 colours|Constraint|
 |What must be the weight of the marble to be sorted?|It should not be more than 5 gms|Constraint|
@@ -67,11 +67,11 @@ Based on the information gathered through interaction with client, initial surve
 
 Problem definition version 1.1
 
-Devise a sorting machine which sorts **multicolour** marbles **as soon as possible**. The machine **use should be easily understood**. It should be a **compact** and **portable machine**.
+Devise a sorting machine which sorts **multicolour** marbles **as soon as possible**.We should be able to **use the machine in an easy way**. It should be a **compact** and **portable machine**.
 
 ### 1.3 Identify constraints
 
- 1.  Machine should sort at least 5 colors.
+ 1.  Machine should sort at least 4 colors.
 1.   It should sort around 5-6 marbles per minute.
 1.   Weight of the machine is around 2-3kg.
 1.   Dimensions should be around `40*25*40` c.cms.
@@ -81,7 +81,7 @@ Devise a sorting machine which sorts **multicolour** marbles **as soon as possib
   
 Problem definition version 1.2
 
-Devise a sorting machine which sorts **multicolour** marbles **as soon as possible**. The machine **use should be easily understood**. It should be a **compact** and **portable machine**.The machine should sort around **5-6 marbles per minute** of at least **5 colours**. The weight of the machine is around **2-3kg** with dimensions of around **`40*25*40` c.cms**. The marble to be sorted should not exceed **diameter of 4cm** and **weight of around 5gms**.
+Devise a sorting machine which sorts **multicolour** marbles **as soon as possible**. We should be able **to use the machine in an easy way**. It should be a **compact** and **portable machine**.The machine should sort around **5-6 marbles per minute** of at least **4 colours**. The weight of the machine is around **2-3kg** with dimensions of around **`40*25*40` c.cms**. The marble to be sorted should not exceed **diameter of 4cm** and **weight of around 5gms**.
 
 ### 1.4 Establish functions
 
@@ -91,4 +91,4 @@ Devise a sorting machine which sorts **multicolour** marbles **as soon as possib
 
 Problem definition version 1.3
 
-Devise a sorting machine which sorts **multicolour** marbles **as soon as possible**. The machine **use should be easily understood**. It should be a **compact** and **portable machine**.The machine should sort around **5-6 items per minute** of at least **5 colours**. The weight of the machine is around **2-3kg** with dimensions of around **`40*25*40` c.cms**.The marble to be sorted should not exceed **diameter of 4cm** and **weight of around 5gms**.The unsorted marbles are placed in a container near colour sensors which after being sensed gets **collected in assigned container** and provides an **alert signal** at the end of the process.
+Devise a sorting machine which sorts **multicolour** marbles **as soon as possible**. The machine **use should be easily understood**. It should be a **compact** and **portable machine**.The machine should sort around **5-6 items per minute** of at least **4 colours**. The weight of the machine is around **2-3kg** with dimensions of around **`40*25*40` c.cms**.The marble to be sorted should not exceed **diameter of 4cm** and **weight of around 5gms**.The unsorted marbles are placed in a container near colour sensors which after being sensed gets **collected in assigned container** and provides an **alert signal** at the end of the process.
