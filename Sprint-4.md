@@ -18,3 +18,12 @@ After the color of the marble is detected and it is aligned by the gate at a par
 Explanation: Sub system 2 and sub system 4 have data interaction because the the display unit should give signal after the marble reaches its container.Sub system 3 and sub system 4 have spatial interaction. 
 
 ## SUBSYSTEM PHOTO
+
+## INDICATION OF COLORS
+![](https://user-images.githubusercontent.com/46927928/57191050-dabd3800-6f3e-11e9-9f30-262cda9a5632.png)
+
+![](https://user-images.githubusercontent.com/46927928/57191052-e446a000-6f3e-11e9-8136-0e81e9ff5a7b.png)
+
+![](https://user-images.githubusercontent.com/46927928/57191067-0809e600-6f3f-11e9-9ad1-38145184c4f5.png)
+
+![](https://user-images.githubusercontent.com/46927928/57191067-0809e600-6f3f-11e9-9ad1-38145184c4f5.png)
