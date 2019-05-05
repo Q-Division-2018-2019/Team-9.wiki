@@ -1,4 +1,5 @@
 # SLIDING PART
+## Building Phase
 ## FABRICATION PLAN
 1. 3 acrylic sheets
 1. Color sensor
@@ -200,4 +201,6 @@ void color()
 ## SUBSYSTEM PHOTO
 
 ![](https://user-images.githubusercontent.com/46927928/57191577-cb40ed80-6f44-11e9-8af1-c3b1846fe251.png)
+## Functionality test
+As soon as the marble falls on the sliding portion,it gets stopped by the two gates on the way of the marble. Just above the gates the color sensor is placed which detects the color of the marble and gives signal to the corresponding LED. When the color of the marble is detected, one of the gate opens forcing the marble to slide down towards the sorting part.The functionality of this part was shown to the guide on 3rd April. 
 
