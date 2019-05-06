@@ -154,6 +154,8 @@ void motor4()
 
 
 ## SUBSYSTEM PHOTO
+![trapezium](https://user-images.githubusercontent.com/47177845/57205583-350cd600-6fdd-11e9-833b-a8c6c4f97e13.png)
+
 ### IMAGE 1
 ![](https://user-images.githubusercontent.com/46927928/57191596-fd524f80-6f44-11e9-89c6-9fd6831333f4.png)
 ### IMAGE 2
